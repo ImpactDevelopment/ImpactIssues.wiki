@@ -9,6 +9,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 * Mods
   - [[Combat]]
   - [[Exploit]]
+    + [[Franky|Exploit#franky]]
   - [[Minigame]]
   - [[Misc]]
   - [[Movement]]
