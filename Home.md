@@ -13,6 +13,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
   - [[Misc]]
   - [[Movement]]
   - [[Render]]
+    + [[ClickGUI|Render#ClickGUI]]
   - [[Player]]
   - [[World]]
 
