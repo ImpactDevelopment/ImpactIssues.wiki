@@ -12,9 +12,9 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
   - [[Minigame]]
   - [[Misc]]
   - [[Movement]]
+  - [[Player]]
   - [[Render]]
     + [[ClickGUI|Render#ClickGUI]]
-  - [[Player]]
   - [[World]]
 
 
