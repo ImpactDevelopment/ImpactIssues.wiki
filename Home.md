@@ -10,6 +10,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
   - [[Combat]]
   - [[Exploit]]
     + [[Franky|Exploit#franky]]
+    + [[Ignite|Exploit#ignite]]
   - [[Minigame]]
   - [[Misc]]
   - [[Movement]]
