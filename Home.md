@@ -16,6 +16,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
     + [[Ignite|Exploit#ignite]]
   - [[Minigame]]
   - [[Misc]]
+    + [[Self Destruct|Misc#self-destruct]]
   - [[Movement]]
   - [[Player]]
   - [[Render]]
