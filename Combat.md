@@ -16,3 +16,23 @@ Range        | `4.25`    | slider | Maximum distance from an entity to the playe
 FOV          | `360.0`   | slider | How close an entity has to be to the crosshair to be targeted
 Visible      | `on`      | toggle | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key    | The key to toggle Aimbot
+
+## Auto Armor
+
+Auto Armor will automatically equip armor in your inventory.
+
+Option       | default   | type   | description
+ :---        | :---      | :---   | :---
+Auto Replace | `on`      | toggle | 
+Visible      | `on`      | toggle | Show in the HUD array list when enabled
+Keybind      | `NONE`    | key    | The key to toggle Auto Armor
+
+## HitBox
+
+HitBox increases the size of the hitbox on all entities
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Size Increase | 0.35      | slider | The amount to increase the size of the hitbox by.
+Visible       | `on`      | toggle | Show in the HUD array list when enabled
+Keybind       | `NONE`    | key    | The key to toggle HitBox
