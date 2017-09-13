@@ -1,6 +1,6 @@
 **Cops and Crims**
 ----------
-Pwnd noobs in a BTEC Counter-Strike: Global Offensive
+Pwn NOOBS in a BTEC Counter-Strike: Global Offensive
 
 | Option            | default | type   | description                                         |
 |-------------------|---------|--------|-----------------------------------------------------|
