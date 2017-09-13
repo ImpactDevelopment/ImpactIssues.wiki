@@ -15,6 +15,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
     + [[Franky|Exploit#franky]]
     + [[Ignite|Exploit#ignite]]
   - [[Minigame]]
+     + [[Cops and Crims|Minigame#cops-and-crims]]
   - [[Misc]]
     + [[Self Destruct|Misc#self-destruct]]
   - [[Movement]]
