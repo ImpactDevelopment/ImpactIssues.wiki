@@ -29,6 +29,8 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
   - [[Player]]
   - [[Render]]
     + [[ClickGUI|Render#ClickGUI]]
+    + [[Anti Blind|Render#anti-blind]]
+    + [[Anti Overlay|Render#anti-overlay]]
   - [[World]]
 
 
