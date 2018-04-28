@@ -11,7 +11,7 @@ Swing            | `on`      | toggle | Whether or not to swing you arm
 Spin Speed       | `10.0`    | slider | The speed that you spin
 Swing Speed      | `1.0`     | slider | The speed that you swing your arm
 Visible          | `on`      | toggle | Show in the HUD array list when enabled
-Keybind          | `NONE`    | key    | The key to toggle Anti AFK
+Keybind          | `NONE`    | key    | The key to toggle Auto Eat
 
 ## Auto Eat
 
