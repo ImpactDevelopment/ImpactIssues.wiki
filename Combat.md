@@ -5,6 +5,7 @@ Aimbot automatically moves your crosshair towards a targeted entity. Not to be c
 Option       | default   | type   | description
  :---        | :---      | :---   | :---
 Walls        | `on`      | toggle | Whether or not to target entities through walls
+Safe         | `on`      | toggle | Whether or not to disable aura when you respawn
 Teammates    | `off`     | toggle | Whether or not to target teammates
 Invisible    | `off`     | toggle | Whether or not to target invisible players
 Sleeping     | `off`     | toggle | Whether or not to target sleeping players
@@ -23,7 +24,8 @@ Auto Armor will automatically equip armor in your inventory.
 
 Option       | default   | type   | description
  :---        | :---      | :---   | :---
-Auto Replace | `on`      | toggle | 
+Delay        | `250`     | slider | Armor equip delay (in ticks, seconds??) Range: 0-1000
+Auto Replace | `on`      | toggle | Whether or not to replace current armor with better armor
 Visible      | `on`      | toggle | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key    | The key to toggle Auto Armor
 
