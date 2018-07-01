@@ -34,7 +34,8 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
     + [[Anti Blind|Render#anti-blind]]
     + [[Anti Overlay|Render#anti-overlay]]
   - [[World]]
-
+* Commands
+  - [[Spammer]]
 
 <!-- External links -->
 [md-links]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links "Markdown link formats"
