@@ -1,5 +1,3 @@
-# Spammer
-
 The spamming module is used to automatically send messages with a given delay.
 You are able to setup multiple configurations, each one with a corresponding `id`.
 
