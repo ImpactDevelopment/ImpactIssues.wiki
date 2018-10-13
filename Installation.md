@@ -12,3 +12,76 @@ _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (st
 6. Launch Minecraft
 7. Create a new profile using the `1.12.2-Impact_4.3` version
 8. Launch the profile, and you're done!
+
+## Installing Impact with MultiMC
+1. Open [MultiMC](https://multimc.org/)
+2. Create a **New Instance** using version 1.12.2, name it Impact 4.3
+3. Right click on instance and click *Edit Instance*
+4. Go to the _Version_ tab
+5. Click *Add Empty*
+6. Choose name Impact 4.3 and uuid `me.zero.clarinet.Impact`
+7. Highlight Impact 4.3 and click *Edit*
+<details> <summary><strong>8. Paste in the content in this dropdown menu (replacing anything in there already)</strong></summary>
+
+```
+{
+    "fileId": "me.zero.clarinet.Impact",
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "mcVersion": "1.12.2",
+    "name": "Impact 4.3",
+    "order": 10,
+    "version": "1.12.2-Impact_4.3",
+    "+tweakers": [
+        "clientapi.load.ClientTweaker"
+    ],
+    "+libraries": [
+        {
+            "name": "net.minecraft:launchwrapper:1.12",
+            "insert": "append",
+            "MMC-depend": "hard"
+        },
+        {
+            "name": "com.github.ImpactDevelopment:Impact:4.3-1.12.2",
+            "url": "https://impactdevelopment.github.io/maven/",
+            "insert": "append",
+            "MMC-depend": "hard"
+        },
+        {
+            "name": "com.github.ImpactDevelopment:ClientAPI:3.0.2",
+            "url": "https://impactdevelopment.github.io/maven/",
+            "insert": "append",
+            "MMC-depend": "hard"
+        },
+        {
+            "name": "com.github.ZeroMemes:Alpine:1.6",
+            "url": "https://impactdevelopment.github.io/maven/",
+            "insert": "append",
+            "MMC-depend": "hard"
+        },
+        {
+            "name": "org.spongepowered:mixin:0.7.8-SNAPSHOT",
+            "url": "http://dl.liteloader.com/versions/",
+            "insert": "append",
+            "MMC-depend": "hard"
+        },
+        {
+            "name": "net.jodah:typetools:0.5.0",
+            "url": "https://repo.maven.apache.org/maven2/",
+            "insert": "append",
+            "MMC-depend": "hard"
+        },
+        {
+            "name": "org.ow2.asm:asm-all:5.2",
+            "url": "http://repo1.maven.org/maven2/",
+            "insert": "append",
+            "MMC-depend": "hard"
+        }
+    ]
+}
+```
+
+</details>   
+‌‌ 
+
+9. Save the file
+10. Click Run and you should see Impact launch :smiley:
