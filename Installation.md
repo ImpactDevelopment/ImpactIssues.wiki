@@ -1,4 +1,4 @@
-## Installation (Windows)
+## Installation
 
 > This guide is for Impact 4.3
 
@@ -13,7 +13,11 @@ _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (st
 7. Create a new profile using the `1.12.2-Impact_4.3` version
 8. Launch the profile, and you're done!
 
-## Installing Impact with MultiMC
+### Other operating systems
+
+Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navigate to the [.minecraft directory location](https://minecraft.gamepedia.com/.minecraft) for your Operating System. All subsequent steps are the same.
+
+## (Advanced) Installing Impact with MultiMC
 1. Open [MultiMC](https://multimc.org/)
 2. Create a **New Instance** using version 1.12.2, name it Impact 4.3
 3. Right click on instance and click *Edit Instance*
