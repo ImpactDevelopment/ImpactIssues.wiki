@@ -15,7 +15,11 @@ _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (st
 
 ### Other operating systems
 
-Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navigate to the [.minecraft directory location](https://minecraft.gamepedia.com/.minecraft) for your Operating System. All subsequent steps are the same.
+Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navigate to the [.minecraft directory](https://minecraft.gamepedia.com/.minecraft) location for your Operating System. All subsequent steps are the same.
+
+- Windows: `%appdata%\.minecraft`
+- Linux: `~/.minecraft`
+- Mac OS X: `~/Library/Application Support/minecraft`
 
 ## (Advanced) Installing Impact with MultiMC
 1. Open [MultiMC](https://multimc.org/)
