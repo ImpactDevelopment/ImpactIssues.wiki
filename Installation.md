@@ -1,6 +1,6 @@
 ## Installation
 
-> This guide is for Impact 4.3
+> This guide is for Impact 4.4
 
 _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (start Minecraft with 1.12.2)._
 
@@ -8,9 +8,9 @@ _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (st
 2. Type `%appdata%`
 3. Press "OK"
 4. Open the folder `.minecraft`
-5. Drag+Drop the `1.12.2-Impact_4.3` folder into `versions`
+5. Drag+Drop the `1.12.2-Impact_4.4` folder into `versions`
 6. Launch Minecraft
-7. Create a new profile using the `1.12.2-Impact_4.3` version
+7. Create a new profile using the `1.12.2-Impact_4.4` version
 8. Launch the profile, and you're done!
 
 ### Other operating systems
@@ -40,55 +40,81 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
     "order": 10,
     "version": "1.12.2-Impact_4.4",
     "+tweakers": [
-        "clientapi.load.ClientTweaker"
+        "clientapi.load.ClientTweaker",
+        "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
         {
-      "name": "net.minecraft:launchwrapper:1.12"
+      "name": "net.minecraft:launchwrapper:1.12",
+      "insert": "append",
+      "MMC-depend": "hard"
+
     },
     {
       "name": "com.github.ImpactDevelopment:Impact:4.4-1.12.2",
-      "url": "https://impactdevelopment.github.io/maven/"
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
-      "url": "https://impactdevelopment.github.io/maven/"
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "com.github.ImpactDevelopment:ClientAPI:3.1.0",
-      "url": "https://impactdevelopment.github.io/maven/"
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "pw.knx:feather:1.0",
-      "url": "https://impactdevelopment.github.io/maven/"
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "cabaletta:baritone-api:1.0.0",
-      "url": "https://impactdevelopment.github.io/maven/"
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "com.github.ZeroMemes:Alpine:1.8",
-      "url": "https://impactdevelopment.github.io/maven/"
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "club.minnced:java-discord-rpc:2.0.1",
-      "url": "https://jcenter.bintray.com/"
+      "url": "https://jcenter.bintray.com/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "club.minnced:discord-rpc-release:v3.3.0",
-      "url": "https://jcenter.bintray.com/"
+      "url": "https://jcenter.bintray.com/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
-      "url": "http://dl.liteloader.com/versions/"
+      "url": "http://dl.liteloader.com/versions/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "net.jodah:typetools:0.5.0",
-      "url": "https://repo.maven.apache.org/maven2/"
+      "url": "https://repo.maven.apache.org/maven2/",
+      "insert": "append",
+      "MMC-depend": "hard"
     },
     {
       "name": "org.ow2.asm:asm-all:5.0.3",
-      "url": "http://repo1.maven.org/maven2/"
+      "url": "http://repo1.maven.org/maven2/",
+      "insert": "append",
+      "MMC-depend": "hard"
     }
     ]
 }
