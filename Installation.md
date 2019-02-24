@@ -1,6 +1,6 @@
 ## Installation
 
-> This guide is for Impact 4.4
+> This guide is for Impact 4.5
 
 _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (start Minecraft with 1.12.2)._
 
@@ -8,9 +8,9 @@ _Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (st
 2. Type `%appdata%`
 3. Press "OK"
 4. Open the folder `.minecraft`
-5. Drag+Drop the `1.12.2-Impact_4.4` folder into `versions`
+5. Drag+Drop the `1.12.2-Impact_4.5` folder into `versions`
 6. Launch Minecraft
-7. Create a new profile using the `1.12.2-Impact_4.4` version
+7. Create a new profile using the `1.12.2-Impact_4.5` version
 8. Launch the profile, and you're done!
 
 ### Other operating systems
@@ -23,12 +23,12 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 
 ## (Advanced) Installing Impact with MultiMC
 1. Open [MultiMC](https://multimc.org/)
-2. Create a **New Instance** using version 1.12.2, name it Impact 4.4
+2. Create a **New Instance** using version 1.12.2, name it Impact 4.5
 3. Right click on instance and click *Edit Instance*
 4. Go to the _Version_ tab
 5. Click *Add Empty*
-6. Choose name Impact 4.4 and uuid `me.zero.clarinet.Impact`
-7. Highlight Impact 4.4 and click *Edit*
+6. Choose name Impact 4.5 and uuid `me.zero.clarinet.Impact`
+7. Highlight Impact 4.5 and click *Edit*
 <details> <summary><strong>8. Paste in the content in this dropdown menu (replacing anything in there already)</strong></summary>
 
 ```
@@ -36,9 +36,9 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.12.2",
-    "name": "Impact 4.4",
+    "name": "Impact 4.5",
     "order": 10,
-    "version": "1.12.2-Impact_4.4",
+    "version": "1.12.2-Impact_4.5",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
@@ -51,7 +51,7 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 
     },
     {
-      "name": "com.github.ImpactDevelopment:Impact:4.4-1.12.2",
+      "name": "com.github.ImpactDevelopment:Impact:4.5-1.12.2",
       "url": "https://impactdevelopment.github.io/maven/",
       "insert": "append",
       "MMC-depend": "hard"
@@ -63,19 +63,13 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
       "MMC-depend": "hard"
     },
     {
-      "name": "com.github.ImpactDevelopment:ClientAPI:3.1.0",
+      "name": "pw.knx:feather:1.0-R1",
       "url": "https://impactdevelopment.github.io/maven/",
       "insert": "append",
       "MMC-depend": "hard"
     },
     {
-      "name": "pw.knx:feather:1.0",
-      "url": "https://impactdevelopment.github.io/maven/",
-      "insert": "append",
-      "MMC-depend": "hard"
-    },
-    {
-      "name": "cabaletta:baritone-api:1.0.0",
+      "name": "cabaletta:baritone-api:1.2",
       "url": "https://impactdevelopment.github.io/maven/",
       "insert": "append",
       "MMC-depend": "hard"
