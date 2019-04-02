@@ -22,6 +22,7 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 - Mac OS X: `~/Library/Application Support/minecraft`
 
 ## (Advanced) Installing Impact with MultiMC
+Video tutorial: https://www.youtube.com/watch?v=KbiA8Xoy6TU
 1. Open [MultiMC](https://multimc.org/)
 2. Create a **New Instance** using version 1.12.2/1.13.2, name it Impact 4.6
 3. Right click on instance and click *Edit Instance*
