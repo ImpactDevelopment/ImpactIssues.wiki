@@ -1,16 +1,16 @@
 ## Installation
 
-> This guide is for Impact 4.5
+> This guide is for Impact 4.5 and 4.6
 
-_Before installing, make sure that you have_ **`Vanilla 1.12.2`** _installed (start Minecraft with 1.12.2)._
+_Before installing, make sure that you have the corresponding version _ **`Vanilla 1.12.2 or Vanilla 1.13.2`** _installed (start Minecraft with the corresponding version)._
 
 1. Open up "Run" (`WIN+R`)
 2. Type `%appdata%`
 3. Press "OK"
 4. Open the folder `.minecraft`
-5. Drag+Drop the `1.12.2-Impact_4.5` folder into `versions`
+5. Drag+Drop the folder into `versions`
 6. Launch Minecraft
-7. Create a new profile using the `1.12.2-Impact_4.5` version
+7. Create a new profile using the just installed version
 8. Launch the profile, and you're done!
 
 ### Other operating systems
