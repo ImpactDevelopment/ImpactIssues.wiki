@@ -23,11 +23,11 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 
 ## (Advanced) Installing Impact with MultiMC
 1. Open [MultiMC](https://multimc.org/)
-2. Create a **New Instance** using version 1.12.2, name it Impact 4.5
+2. Create a **New Instance** using version `1.12.2` or `1.13.2`, name it `Impact 4.5` or `Impact 4.6` 
 3. Right click on instance and click *Edit Instance*
 4. Go to the _Version_ tab
 5. Click *Add Empty*
-6. Choose name Impact 4.5 and uuid `me.zero.clarinet.Impact`
+6. Choose name `Impact 4.5` or `Impact 4.6` and uuid `me.zero.clarinet.Impact`
 7. Highlight Impact 4.5 and click *Edit*
 <details> <summary><strong>8. Paste this: (Impact 4.5) (replacing anything in there already)</strong></summary>
 
