@@ -28,7 +28,7 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 4. Go to the _Version_ tab
 5. Click *Add Empty*
 6. Choose name `Impact 4.5` or `Impact 4.6` and uuid `me.zero.clarinet.Impact`
-7. Highlight Impact 4.5 and click *Edit*
+7. Highlight Impact and click *Edit*
 <details> <summary><strong>8. Paste this: (Impact 4.5) (replacing anything in there already)</strong></summary>
 
 ```
@@ -292,4 +292,5 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 
 </details>   
 9. Save the file
+
 10. Click Run and you should see Impact launch :smiley:
