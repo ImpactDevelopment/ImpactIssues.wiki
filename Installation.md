@@ -29,7 +29,7 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 5. Click *Add Empty*
 6. Choose name Impact 4.5 and uuid `me.zero.clarinet.Impact`
 7. Highlight Impact 4.5 and click *Edit*
-<details> <summary><strong>8. Paste in the content in this dropdown menu (replacing anything in there already)</strong></summary>
+<details> <summary><strong>8. Paste this: (Impact 4.5) (replacing anything in there already)</strong></summary>
 
 ```
 {
@@ -117,5 +117,179 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 </details>   
 ‌‌ 
 
+<details> <summary><strong>8. Paste this: (Impact 4.6 for 1.12.2) (replacing anything in there already)</strong></summary>
+
+```
+{
+    "fileId": "me.zero.clarinet.Impact",
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "mcVersion": "1.12.2",
+    "name": "Impact 4.6",
+    "order": 10,
+    "version": "1.12.2-Impact_4.6",
+    "+tweakers": [
+        "clientapi.load.ClientTweaker",
+        "baritone.launch.BaritoneTweaker"
+    ],
+    "+libraries": [
+        {
+      "name": "net.minecraft:launchwrapper:1.12",
+      "insert": "append",
+      "MMC-depend": "hard"
+
+    },
+    {
+      "name": "com.github.ImpactDevelopment:Impact:4.6-1.12.2",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "pw.knx:feather:1.0-R1",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "cabaletta:baritone-api:1.2",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "com.github.ZeroMemes:Alpine:1.8",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "club.minnced:java-discord-rpc:2.0.1",
+      "url": "https://jcenter.bintray.com/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "club.minnced:discord-rpc-release:v3.3.0",
+      "url": "https://jcenter.bintray.com/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
+      "url": "http://dl.liteloader.com/versions/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "net.jodah:typetools:0.5.0",
+      "url": "https://repo.maven.apache.org/maven2/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "org.ow2.asm:asm-all:5.0.3",
+      "url": "http://repo1.maven.org/maven2/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    }
+    ]
+}
+```
+
+</details>   
+
+
+<details> <summary><strong>8. Paste this: (Impact 4.6 for 1.13.2) (replacing anything in there already)</strong></summary>
+
+```
+{
+    "fileId": "me.zero.clarinet.Impact",
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "mcVersion": "1.13.2",
+    "name": "Impact 4.6",
+    "order": 10,
+    "version": "1.13.2-Impact_4.6",
+    "+tweakers": [
+        "clientapi.load.ClientTweaker",
+        "baritone.launch.BaritoneTweaker"
+    ],
+    "+libraries": [
+        {
+      "name": "net.minecraft:launchwrapper:1.13",
+      "insert": "append",
+      "MMC-depend": "hard"
+
+    },
+    {
+      "name": "com.github.ImpactDevelopment:Impact:4.6-1.13.2",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "pw.knx:feather:1.0-R1",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "cabaletta:baritone-api:1.2",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "com.github.ZeroMemes:Alpine:1.8",
+      "url": "https://impactdevelopment.github.io/maven/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "club.minnced:java-discord-rpc:2.0.1",
+      "url": "https://jcenter.bintray.com/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "club.minnced:discord-rpc-release:v3.3.0",
+      "url": "https://jcenter.bintray.com/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
+      "url": "http://dl.liteloader.com/versions/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "net.jodah:typetools:0.5.0",
+      "url": "https://repo.maven.apache.org/maven2/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    },
+    {
+      "name": "org.ow2.asm:asm-all:5.0.3",
+      "url": "http://repo1.maven.org/maven2/",
+      "insert": "append",
+      "MMC-depend": "hard"
+    }
+    ]
+}
+```
+
+</details>   
 9. Save the file
 10. Click Run and you should see Impact launch :smiley:
