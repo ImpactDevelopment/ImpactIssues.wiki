@@ -6,8 +6,9 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 
 ## Table of Contents
 * [[Installation]]
-  - [[Using Impact with MultiMC | Installation#installing-impact-with-multimc]]
-  - [[Using Impact 4.6 with MultiMC |Using-Impact-4.6-with-MultiMC]]
+  - [[Using Impact with MultiMC | Installing-with-MultiMC]]
+  - [[Adding LiteLoader]]
+  - [[Adding OptiFine]]
 * Mods
   - [[Combat]]
     + [[Aimbot|Combat#aimbot]]
