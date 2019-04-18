@@ -82,7 +82,7 @@ See [[Installation]]
         },
         {
             "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
-            "url": "http://dl.liteloader.com/versions/",
+            "url": "http://repo.spongepowered.org/maven/",
             "insert": "append",
             "MMC-depend": "hard"
         },
@@ -169,7 +169,7 @@ See [[Installation]]
         },
         {
             "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
-            "url": "http://dl.liteloader.com/versions/",
+            "url": "http://repo.spongepowered.org/maven/",
             "insert": "append",
             "MMC-depend": "hard"
         },
