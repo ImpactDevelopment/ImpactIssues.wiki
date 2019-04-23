@@ -82,9 +82,16 @@ See [[Installation]]
         },
         {
             "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
-            "url": "http://repo.spongepowered.org/maven/",
             "insert": "append",
-            "MMC-depend": "hard"
+            "MMC-depend": "hard",
+			"downloads": {
+                "artifact": {
+                    "path": "org/spongepowered/mixin/0.7.10-SNAPSHOT/0.7.10-SNAPSHOT.jar",
+                    "size": 1017668,
+                    "sha1": "62282bd6b2a4a3b3a068e4900309858d91187df3",
+                    "url": "https://repo.spongepowered.org/maven/org/spongepowered/mixin/0.7.10-SNAPSHOT/mixin-0.7.10-20180611.151716-1.jar"
+                }
+	        }
         },
         {
             "name": "net.jodah:typetools:0.5.0",
@@ -169,9 +176,16 @@ See [[Installation]]
         },
         {
             "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
-            "url": "http://repo.spongepowered.org/maven/",
             "insert": "append",
-            "MMC-depend": "hard"
+            "MMC-depend": "hard",
+			"downloads": {
+                "artifact": {
+                    "path": "org/spongepowered/mixin/0.7.10-SNAPSHOT/0.7.10-SNAPSHOT.jar",
+                    "size": 1017668,
+                    "sha1": "62282bd6b2a4a3b3a068e4900309858d91187df3",
+                    "url": "https://repo.spongepowered.org/maven/org/spongepowered/mixin/0.7.10-SNAPSHOT/mixin-0.7.10-20180611.151716-1.jar"
+                }
+	        }
         },
         {
             "name": "net.jodah:typetools:0.5.0",
