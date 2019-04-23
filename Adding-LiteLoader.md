@@ -1,4 +1,9 @@
+**# LITELOADER IS DEAD, LAUNCHING WITH LITELOADER, VISITING THEIR WEBSITE OR INSTALLING WILL NO LONGER WORK**
+
+
+
 # Instructions for adding LiteLoader to Impact
+
 
 ## First, install Impact
 
