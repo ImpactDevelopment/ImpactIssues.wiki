@@ -13,6 +13,7 @@ Makes you walk.
 
 Option        | default   |type    | description
  :---         | :---      | :---   | :---
+Mod           | `Basic`   | toggle | Whether to just walk or use Baritone for pathing
 Visible       | `on`      | toggle | Show in the HUD array list when enabled
 Keybind       | `NONE`    | key    | The key to toggle Auto Walk
 
