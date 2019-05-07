@@ -1,8 +1,3 @@
-#
-
----
-
-
 # Instructions for adding LiteLoader to Impact
 
 
