@@ -118,7 +118,7 @@ See [[Installation]]
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
-    "mcVersion": "1.13.3",
+    "mcVersion": "1.13.2",
     "name": "Impact 4.6",
     "order": 10,
     "version": "1.13.2-Impact_4.6",
