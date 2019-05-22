@@ -1,8 +1,10 @@
 ![](https://imgur.com/OgIsWo4.jpg)
 
-If you run into this issue, there are two possible ways to get around it.
+If you run into this issue, there are three possible ways to get around it.
 
-1. Instead of opening the .jar by double clicking, right click the file (control+click) and select Open, like this ![](https://imgur.com/PGLKP2E.jpg). The same window will come up, but now there is an Open option next to Cancel, like this: ![](https://imgur.com/mo1yYRZ.jpg)
+1. Instead of opening the .jar by double clicking, right click the file (control+click) and select Open, like this ![](https://imgur.com/PGLKP2E.jpg)
+
+The same window will come up, but now there is an Open option next to Cancel, like this: ![](https://imgur.com/mo1yYRZ.jpg)
 
 2. If that doesn't work, open Terminal.app and paste in `java -jar Downloads/installer-0.1.0-all.jar` then hit enter.
 
