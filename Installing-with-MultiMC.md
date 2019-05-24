@@ -2,10 +2,6 @@
 
 There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) available too, however we recomend you still read this section thoroughly.
 
-## First, install Impact
-
-See [[Installation]]
-
 ## Then follow these installation steps
 
 1. Open [MultiMC](https://multimc.org/)
