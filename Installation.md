@@ -6,6 +6,10 @@ The easiest way to install Impact is by using the [Installer](/ImpactDevelopment
 
 Once you have downloaded the Installer jar, you need to run it with Java 1.8 or newer, so make sure you have [Java] installed first! It will run and look something like this:
 
+<img width="500" alt="Example installer" src="https://i.imgur.com/OHCzlem.png">
+
+Simply select the Minecraft, Impact and Baritone versions you wish to install and click the `Install` button. If compatible OptiFine versions have already been installed, you will be able to create a profile that makes use of one of them. See [[Adding OptiFine]] for more detail.
+
 ## Manually installing
 
 > This guide is for Impact 4.5 and 4.6
