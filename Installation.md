@@ -1,4 +1,12 @@
-## Installation
+## Using the installer
+
+The easiest way to install Impact is by using the [Installer](/ImpactDevelopment/Installer). From the [Installer's Releases page](/ImpactDevelopment/Installer/releases) you can download the latest version of the installer. You should click on the `.jar` file in the `Assets` section of the latest release, for example:
+
+<img width="500" alt="Example download" src="https://i.imgur.com/r0vmY7R.png">
+
+Once you have downloaded the Installer jar, you need to run it with Java 1.8 or newer, so make sure you have [Java] installed first! It will run and look something like this:
+
+## Manually installing
 
 > This guide is for Impact 4.5 and 4.6
 
@@ -21,3 +29,5 @@ Rather than using `WIN+R` and navigating to `%appdata%\.minecraft`, instead navi
 - Windows: `%appdata%\.minecraft`
 - Linux: `~/.minecraft`
 - Mac OS X: `~/Library/Application Support/minecraft`
+
+[Java]: https://www.java.com/download
