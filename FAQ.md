@@ -54,4 +54,4 @@ its anti-hunger and isn't fixable. changing the mode can help. turn off that mod
 
 ### where is changelog? how do i know what is new?
 
-[changelog here](https://impactdevelopment.github.io/changelog)
+[here](https://impactdevelopment.github.io/changelog)
