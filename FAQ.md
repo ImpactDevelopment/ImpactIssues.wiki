@@ -12,6 +12,10 @@ no :wink:
 
 okay. [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after adfly
 
+### i have downloaded your installer what do i do with it
+
+run it. dont drag it into minecraft, dont open it with winrar, dont add it as a forgemod (yes people do all of these quite commonly). if you got the exe, RUN the exe. if you got the jar, RUN the jar.
+
 ### only one side of xray is rendering waaaaaah
 
 reinstall with no optifine
