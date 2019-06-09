@@ -26,7 +26,7 @@ reinstall with no optifine
 
 ### i die when i hit water :-(
  
-its anti-hunger and isn't fixable. turn off that module, or dont go in water.
+its anti-hunger and isn't fixable. changing the mode can help. turn off that module, or dont go in water.
 
 ### i need help using the client (but it's not a bug and its not a suggestion of a new feature)
 
