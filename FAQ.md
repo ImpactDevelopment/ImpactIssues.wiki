@@ -32,13 +32,17 @@ its anti-hunger and isn't fixable. turn off that module, or dont go in water.
 
 1.12.2 4.6 only. yes there are a handful of bugs. no they won't be fixed it's way too much effort for so few users.
 
-### how do i donate
-
-[here](https://impactdevelopment.github.io/#donate)
-
 ### multimc
 
 [here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Installing-with-MultiMC)
+
+### liteloader
+
+[here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Adding-LiteLoader)
+
+### how do i donate
+
+[here](https://impactdevelopment.github.io/#donate)
 
 ### where is changelog? how do i know what is new?
 
