@@ -18,7 +18,7 @@ run it. dont drag it into minecraft, dont open it with winrar, dont add it as a 
 
 ### i have installed your client what do i do with it
 
-once you're in game open up clickgui with rshift, then you're off to the races
+once you're in game open up clickgui with rshift, then you're off to the races. expand things with right click.
 
 ### only one side of xray is rendering waaaaaah
 
