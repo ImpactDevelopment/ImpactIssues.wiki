@@ -10,7 +10,7 @@ no :wink:
 
 ### i dont want to do your adfly
 
-okay. here [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after adfly
+okay. [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after adfly
 
 ### only one side of xray is rendering waaaaaah
 
