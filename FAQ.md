@@ -20,9 +20,13 @@ reinstall with no optifine
 
 Turn anti-hunger to effective
 
+### i need help using the client (but it's not a bug and its not a suggestion of a new feature)
+
+#help on the [discord](https://discord.gg/YFhR2Ab)
+
 ### i have a bug report or feature suggestion
 
-https://github.com/impactdevelopment/impactclient/issues
+[put em here](https://github.com/impactdevelopment/impactclient/issues)
 
 ### forge
 
