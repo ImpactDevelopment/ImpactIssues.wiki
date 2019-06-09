@@ -8,4 +8,8 @@ no :wink:
 
 reinstall with no optifine
 
+### i die when i hit water :-(
+
+Turn anti-hunger to effective
+
 
