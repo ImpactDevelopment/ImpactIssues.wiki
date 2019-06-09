@@ -40,6 +40,10 @@ its anti-hunger and isn't fixable. changing the mode can help. turn off that mod
 
 1.12.2 4.6 only. yes there are a handful of bugs. no they won't be fixed it's way too much effort for so few users.
 
+### impact crashes / does something weird when i run it with X other forge mod
+
+i dont care
+
 ### multimc
 
 [here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Installing-with-MultiMC)
