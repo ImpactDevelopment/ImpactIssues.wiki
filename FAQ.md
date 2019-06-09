@@ -1,12 +1,16 @@
 this is a faq
 
+### how do i install
+
+download from [site](https://impactdevelopment.github.io)
+
 ### my anti virus says the installer is a virus is it a virus
 
 no :wink: 
 
 ### i dont want to do your adfly
 
-okay. here [here](impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after adfly
+okay. here [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after adfly
 
 ### only one side of xray is rendering waaaaaah
 
@@ -24,4 +28,14 @@ https://github.com/impactdevelopment/impactclient/issues
 
 1.12.2 4.6 only. yes there are a handful of bugs. no they won't be fixed it's way too much effort for so few users.
 
+### how do i donate
 
+[here](https://impactdevelopment.github.io/#donate)
+
+### multimc
+
+[here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Installing-with-MultiMC)
+
+### where is changelog? how do i know what is new?
+
+[changelog here](https://impactdevelopment.github.io/changelog)
