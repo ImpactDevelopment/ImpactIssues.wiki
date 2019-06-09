@@ -17,8 +17,8 @@ okay. [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed
 reinstall with no optifine
 
 ### i die when i hit water :-(
-
-Turn anti-hunger to effective
+ 
+its anti-hunger and isn't fixable. turn off that module, or dont go in water.
 
 ### i need help using the client (but it's not a bug and its not a suggestion of a new feature)
 
