@@ -39,7 +39,9 @@ You will see
 
 ```
     {
-      "name": "optifine:OptiFine:1.12.2_HD_U_E2" //can be anything else depending on your version
+      "name": "optifine:OptiFine:1.12.2_HD_U_E7" //can be anything else depending on your version,
+      "MMC-hint": "local", // You might have to add this
+      "MMC-filename": "OptiFine_1.13.2_HD_U_E7.jar" // You might have to add this
     },
 ```
 
@@ -51,9 +53,11 @@ You will see
 - You will need to add paste what you copied here
 
 ```
-  "libraries": [
+  "+libraries": [
     {
-      "name": "optifine:OptiFine:1.12.2_HD_U_E2"
+      "name": "optifine:OptiFine:1.12.2_HD_U_E7",
+      "MMC-hint": "local",
+      "MMC-filename": "OptiFine_1.13.2_HD_U_E7.jar"
     },
     { ...
 ```
@@ -84,34 +88,27 @@ _like this_
 Find the `"arguments": { "game": [] }` section, it'll look like this:
 
 ```json
-"arguments": {
-  "game": [
-    "--tweakClass",
-    "clientapi.load.ClientTweaker",
-    "--tweakClass",
-    "baritone.launch.BaritoneTweaker"
-  ]
-},
+    "+tweakers": [
+        "clientapi.load.ClientTweaker",
+        "baritone.launch.BaritoneTweaker"
+    ],
 ```
 
-Add `"--tweakClass"` and `"optifine.OptiFineForgeTweaker"` to the `game` array so that it looks like:
+Add `"optifine.OptiFineForgeTweaker"` to the `+tweakers` array so that it looks like:
 
-```json
-"arguments": {
-  "game": [
-    "--tweakClass",
-    "clientapi.load.ClientTweaker",
-    "--tweakClass",
-    "baritone.launch.BaritoneTweaker",
-    "--tweakClass",
-    "optifine.OptiFineForgeTweaker"
-  ]
-},
 ```
+    "+tweakers": [
+        "clientapi.load.ClientTweaker",
+        "baritone.launch.BaritoneTweaker",
+	"optifine.OptiFineForgeTweaker" // Add this
+    ],
+```
+
+Go to the main instance folder. You should see the .minecraft folder and the patches folder. This means you're in the right folder. In the main folder, create a folder called `libraries`. In the folder, copy and paste the optifine file that you downloaded. (The name should be something like `OptiFine_1.13.2_HD_U_E7.jar`.)
 
 </details>
 
-When it's completed just restart your launcher and you should have OptiFine
+When it's completed just restart your launcher and you should have OptiFine.
 
 ## [Advanced] Have multiple profiles consist of one having OptiFine and the other without
 
