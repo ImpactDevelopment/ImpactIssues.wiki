@@ -1,61 +1,59 @@
-this is a faq
+### How do I install it?
 
-### how do i install
+Download from the [site](https://impactdevelopment.github.io).
 
-download from [site](https://impactdevelopment.github.io)
+### My antivirus says the installer is a virus. Is it a virus?
 
-### my anti virus says the installer is a virus is it a virus
+No... :wink: 
 
-no :wink: 
+### I don't want to go through the Adfly.
 
-### i dont want to do your adfly
+Okay. [Here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after Adfly.
 
-okay. [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after adfly
+### I have downloaded your installer. What do i do with it?
 
-### i have downloaded your installer what do i do with it
+Run it. Don't drag it into Minecraft, don't open it with Winrar, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
 
-run it. dont drag it into minecraft, dont open it with winrar, dont add it as a forgemod (yes people do all of these quite commonly). if you got the exe, RUN the exe. if you got the jar, RUN the jar.
+### I have installed your client. What do I do with it?
 
-### i have installed your client what do i do with it
+Once you're in game, open up `ClickGUI` with `rshift`. Then, you're off to the races. Expand the tabs with right click.
 
-once you're in game open up clickgui with rshift, then you're off to the races. expand things with right click.
+### Only one side of X Ray is rendering. :sob:
 
-### only one side of xray is rendering waaaaaah
+Reinstall with no Optifine.
 
-reinstall with no optifine
-
-### i die when i hit water :-(
+### I die when I hit water. :cry:
  
-its anti-hunger and isn't fixable. changing the mode can help. turn off that module, or dont go in water.
+Its `Anti Hunger` and isn't fixable. Changing the mode can help. Turn off that module, or don't walk into water.
 
-### i need help using the client (but it's not a bug and its not a suggestion of a new feature)
+### I need help using the client (but it's not a bug or a new feature suggestion.)
 
-#help on the [discord](https://discord.gg/YFhR2Ab)
+`#help` on the [discord](https://discord.gg/YFhR2Ab).
 
-### i have a bug report or feature suggestion
+### I have a bug report or a new feature suggestion.
 
-[put em here](https://github.com/impactdevelopment/impactclient/issues)
+Put 'em [here](https://github.com/impactdevelopment/impactclient/issues).
 
-### forge
+### Forge?
 
-1.12.2 4.6 only. yes there are a handful of bugs. no they won't be fixed it's way too much effort for so few users.
+Minecraft 1.12.2 w/ Impact 4.6 only. Yes, there are a handful of bugs. No, they won't be fixed. It's way too much effort for so few users.
 
-### impact crashes / does something weird when i run it with X other forge mod
+### Impact crashes/does something weird when I run it with [insert amount here] other forge mods.
 
-i dont care
+We don't care.
 
-### multimc
+### MultiMC?
 
-[here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Installing-with-MultiMC)
+[Here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Installing-with-MultiMC).
 
-### liteloader
+### Liteloader?
 
-[here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Adding-LiteLoader)
+[Here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Adding-LiteLoader).
 
-### how do i donate
+### How do I donate?
 
-[here](https://impactdevelopment.github.io/#donate)
+[Here](https://impactdevelopment.github.io/#donate).
 
-### where is changelog? how do i know what is new?
+### Where is changelog? How do I know what is new?
 
-[here](https://impactdevelopment.github.io/changelog)
+[Here](https://impactdevelopment.github.io/changelog).
