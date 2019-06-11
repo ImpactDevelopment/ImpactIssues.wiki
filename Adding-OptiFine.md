@@ -85,9 +85,9 @@ _like this_
 
 <details><summary><strong>Versions from 4.6 (1.13.2) and up</strong></summary>
 
-Find the `"arguments": { "game": [] }` section, it'll look like this:
+Find the `"+tweakers": []` section, it'll look like this:
 
-```json
+```
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
