@@ -58,5 +58,5 @@ We don't care.
 
 [Here](https://impactdevelopment.github.io/changelog).
 
-###Q: Come on, [insert client here] has it! Can't you just skid it?
+### Q: Come on, [insert client here] has it! Can't you just skid it?
 A: No, skidding is gay.
