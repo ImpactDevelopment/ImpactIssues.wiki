@@ -18,6 +18,10 @@ Run it. Don't drag it into Minecraft, don't open it with Winrar, don't add it as
 
 I'm sorry I can't help you with that. See previous question.
 
+### I'm on Mac and it won't let me open the installer
+
+[[Opening the installer on Mac]]
+
 ### I have installed your client. What do I do with it?
 
 Once you're in game, open up `ClickGUI` with `rshift`. Then, you're off to the races. Expand the tabs with right click.
