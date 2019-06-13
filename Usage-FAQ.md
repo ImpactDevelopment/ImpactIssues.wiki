@@ -34,7 +34,7 @@ Its `Anti Hunger` and isn't fixable. It only happens on certain servers / antich
 
 ### I need help using the client (but it's not a bug or a new feature suggestion.)
 
-`#help` on the [discord](https://discord.gg/YFhR2Ab).
+`#help` on the [discord](https://discord.gg/E3mfFJz).
 
 ### I have a bug report or a new feature suggestion.
 
