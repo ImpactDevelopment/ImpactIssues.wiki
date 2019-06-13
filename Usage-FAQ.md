@@ -49,3 +49,7 @@ For this reason, any issue that only occurs on Forge will be closed immediately.
 ### Come on, [insert client here] has it! Can't you just skid it?
 
 No
+
+### Can I dupe with impact? 
+
+Depends on the dupe
