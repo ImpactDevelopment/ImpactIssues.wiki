@@ -54,6 +54,6 @@ No
 
 Depends on the dupe
 
-**### What does Franky do?
+### What does Franky do?
 
-Exactly what you think**
+It does exactly what you think it does
