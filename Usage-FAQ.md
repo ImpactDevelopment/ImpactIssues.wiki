@@ -1,1 +1,32 @@
 Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]] if you have a question about installation and setup.
+
+### How do I start?
+
+Once you're in game, open up `ClickGUI` with `rshift`. You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
+
+### Only one side of X Ray is rendering on 1.13.2 :sob:
+
+Reinstall with no Optifine.
+
+### I die when I hit water. :cry:
+ 
+Its `Anti Hunger` and isn't fixable. It only happens on certain servers / anticheats. Changing the mode can help. Turn off that module, or don't walk into water.
+
+### I need help using the client (but it's not a bug or a new feature suggestion.)
+
+`#help` on the [discord](https://discord.gg/YFhR2Ab).
+
+### I have a bug report or a new feature suggestion.
+
+Put 'em [here](https://github.com/impactdevelopment/impactclient/issues).
+
+
+### Impact crashes/does something weird when I run it with [insert amount here] other forge mods.
+
+.Look at the number of open bugs. Seriously take a look its [here](https://github.com/impactdevelopment/impactclient/issues?q=is%3Aopen+is%3Aissue+label%3ABug). Every single one of those occurs on normal Impact without Forge or any other mods, and so every single one of those is more important than some weird incompatibility where something doesn't work perfectly when you have literally dozens of other mods installed. 
+
+For this reason, any issue that only occurs on Forge will be closed immediately. Sorry.
+
+### Come on, [insert client here] has it! Can't you just skid it?
+
+No
