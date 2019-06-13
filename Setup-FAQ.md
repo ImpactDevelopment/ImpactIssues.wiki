@@ -22,6 +22,10 @@ Run it. Don't drag it into Minecraft, don't open it with Winrar, don't add it as
 
 I'm sorry I can't help you with that. See previous question.
 
+### I have opened your installer jar with WinRAR and I am determined to make this work without installing Java
+
+Have fun
+
 ### I'm on Mac and it won't let me open the installer
 
 [[Opening the installer on Mac]]
