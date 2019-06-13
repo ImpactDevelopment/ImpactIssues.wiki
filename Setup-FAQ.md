@@ -2,7 +2,9 @@ Frequently Asked Questions about installing and setting up the client. If you ha
 
 ### How do I install it?
 
-Download from the [site](https://impactdevelopment.github.io).
+Download the installer from the [site](https://impactdevelopment.github.io).
+
+If you are on Windows, **please** download the Windows only version of the installer.
 
 ### My antivirus says the installer is a virus. Is it a virus?
 
