@@ -4,6 +4,16 @@ Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]
 
 Once you're in game, open up `ClickGUI` with `rshift`. You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
 
+### Where is entity speed?
+
+Under Riding, which is on the Movement pane.
+
+### How do I add blocks to X Ray? How do I add blocks to Search?
+
+`.xray add diamond_ore`
+
+`.search add ender_chest`
+
 ### Only one side of X Ray is rendering on 1.13.2 :sob:
 
 Reinstall with no Optifine.
