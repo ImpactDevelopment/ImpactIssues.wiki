@@ -4,6 +4,10 @@ Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]
 
 Once you're in game, open up `ClickGUI` with `rshift`. You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
 
+### How do I know what these modules do?
+
+Each module and setting has a tooltip explaining what it does. This wiki has some pages too, there's a page for each pane.
+
 ### Where is entity speed?
 
 Under Riding, which is on the Movement pane.
@@ -18,6 +22,12 @@ Under Riding, which is on the Movement pane.
 
 Reinstall with no Optifine.
 
+### I want to type a message in chat beginning with `.`
+
+Use `\`. For example, `.rotate` rotates you and says nothing in chat, `\.rotate` says `.rotate` in chat.
+
+If you need to type a message beginning with `#` you need to disable that prefix for baritone chat control. The command is `.b prefixControl false`.
+
 ### I die when I hit water. :cry:
  
 Its `Anti Hunger` and isn't fixable. It only happens on certain servers / anticheats. Changing the mode can help. Turn off that module, or don't walk into water.
@@ -30,10 +40,9 @@ Its `Anti Hunger` and isn't fixable. It only happens on certain servers / antich
 
 Put 'em [here](https://github.com/impactdevelopment/impactclient/issues).
 
-
 ### Impact crashes/does something weird when I run it with [insert amount here] other forge mods.
 
-.Look at the number of open bugs. Seriously take a look its [here](https://github.com/impactdevelopment/impactclient/issues?q=is%3Aopen+is%3Aissue+label%3ABug). Every single one of those occurs on normal Impact without Forge or any other mods, and so every single one of those is more important than some weird incompatibility where something doesn't work perfectly when you have literally dozens of other mods installed. 
+Look at the number of open bugs. Seriously take a look its [here](https://github.com/impactdevelopment/impactclient/issues?q=is%3Aopen+is%3Aissue+label%3ABug). Every single one of those occurs on normal Impact without Forge or any other mods, and so every single one of those is more important than some weird incompatibility where something doesn't work perfectly when you have literally dozens of other mods installed. 
 
 For this reason, any issue that only occurs on Forge will be closed immediately. Sorry.
 
