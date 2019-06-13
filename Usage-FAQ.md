@@ -1,0 +1,1 @@
+Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]] if you have a question about installation and setup.
