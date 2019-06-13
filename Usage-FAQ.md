@@ -22,7 +22,7 @@ Under Riding, which is on the Movement pane.
 
 Reinstall with no Optifine.
 
-### I want to type a message in chat beginning with `.`
+### I want to type a message in chat beginning with `.` or `#`
 
 Use `\`. For example, `.rotate` rotates you and says nothing in chat, `\.rotate` says `.rotate` in chat.
 
