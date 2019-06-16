@@ -30,6 +30,12 @@ Use `\`. For example, `.rotate` rotates you and says nothing in chat, `\.rotate`
 
 If you need to type a message beginning with `#` you need to disable that prefix for baritone chat control. The command is `.b prefixControl false`.
 
+### I don't know how the setup for Spammer works! / I'm stuck in the Spammer!
+
+[[Spammer]]
+
+(spoiler: you probably want `:cancel`)
+
 ### I die when I hit water. :cry:
  
 Its `Anti Hunger` and isn't fixable. It only happens on certain servers / anticheats. Changing the mode can help. Turn off that module, or don't walk into water.
