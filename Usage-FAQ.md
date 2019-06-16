@@ -2,7 +2,7 @@ Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]
 
 ### How do I start?
 
-Once you're in game, open up `ClickGUI` with `rshift`. You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
+Once you're in game, open up `ClickGUI`. By default, this is bound to Right Shift. If this is changed somehow you can run `.bind clickgui rshift` in chat to reset it. You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
 
 ### How do I know what these modules do?
 
