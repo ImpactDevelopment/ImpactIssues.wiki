@@ -1,6 +1,6 @@
 Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]] if you have a question about installation and setup.
 
-### How do I start?
+### How do I start?  / ClickGUI won't open! / I can't toggle mods.
 
 Once you're in game, open up `ClickGUI`. By default, this is bound to Right Shift. If this is changed somehow you can run `.bind clickgui rshift` in chat to reset it. You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
 
