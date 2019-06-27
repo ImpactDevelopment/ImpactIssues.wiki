@@ -16,7 +16,7 @@ Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=
 
 ### I have downloaded your installer. What do I do with it?
 
-Run it. Don't drag it into Minecraft, don't open it with Winrar, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
+Run it. Don't drag it into Minecraft, **don't open it with Winrar**, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
 
 ### I have downloaded a jar. I don't care that it's called `installer`. My instincts are telling me to put it in `.minecraft/mods` and I can't control myself!!
 
