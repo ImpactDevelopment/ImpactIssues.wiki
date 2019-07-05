@@ -65,7 +65,3 @@ Depends on the dupe
 ### What does Franky do?
 
 It does exactly what you think it does
-
-### Can't see anything when I join a server or single player world.
-
-Turn off freecam 
