@@ -38,7 +38,7 @@ If you need to type a message beginning with `#` you need to disable that prefix
 
 ### I die when I hit water. :cry:
  
-Its `Anti Hunger` and isn't fixable. It only happens on certain servers / anticheats. Changing the mode can help. Turn off that module, or don't walk into water.
+Its `Anti Hunger` and will be fixed in the next release. It only happens on certain servers / anticheats. Changing the mode can help. Turn off that module, or don't walk into water.
 
 ### I need help using the client (but it's not a bug or a new feature suggestion.)
 
