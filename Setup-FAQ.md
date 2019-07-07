@@ -8,7 +8,13 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 ### My antivirus says the installer is a virus. Is it a virus?
 
-No... :wink: 
+No.
+
+[Here](https://github.com/ImpactDevelopment/Installer) is the source code which you can build for yourself.
+
+[Here](https://www.virustotal.com/gui/file/79c069fb57f62122b3ad05a4b8282e7c3f4124041495adb6b91770dae6211ec3/detection) is the clean VirusTotal scan for the installer .jar.
+
+[Here](https://www.virustotal.com/gui/file/ec9beca2c8dd3158b129908c94a533384c296cfa89dc77c146b4972a25940a46/detection) is the scan for the .exe. It triggers McAfee only, since it is a jar that downloads and installs files (which is the entire point).
 
 ### I don't want to do your Adfly.
 
