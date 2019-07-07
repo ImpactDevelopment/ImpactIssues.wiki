@@ -20,6 +20,10 @@ Under Riding, which is on the Movement pane.
 
 `.search add ender_chest`
 
+### Baritone?
+
+Settings for Baritone are under Movement -> Baritone. This controls the behavior of the modules Auto Walk, Auto Mine, and Hunt, as well as Baritone's chat controlled features (such as `.b click` and `.b farm`). Freecam can be used at the same time as any of these (and is very worth trying out).
+
 ### Only one side of X Ray is rendering on 1.13.2 :sob:
 
 Reinstall with no Optifine.
