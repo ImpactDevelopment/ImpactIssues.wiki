@@ -6,6 +6,12 @@ Download the installer from the [site](https://impactdevelopment.github.io).
 
 If you are on Windows, **please** download the Windows only version of the installer.
 
+### Is there a video tutorial?
+
+[Windows Tutorial](https://youtu.be/i6Wr7t5lF3I)
+
+[General Tutorial](https://www.youtube.com/watch?v=k_29vgkPUbk)
+
 ### My antivirus says the installer is a virus. Is it a virus?
 
 No.
