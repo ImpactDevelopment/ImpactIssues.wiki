@@ -8,11 +8,11 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 ### Is there a video tutorial on how to install Impact?
 
-[Windows Tutorial](https://www.youtube.com/watch?v=QP6CN-1JYYE)
+[Windows Tutorial](https://youtu.be/QP6CN-1JYYE)
 
 [Mac OSX Tutorial](https://www.youtube.com/watch?v=BBO0v4eq95k)
 
-[General Tutorial](https://www.youtube.com/watch?v=k_29vgkPUbk)
+[Linux Tutorial](https://youtu.be/XPLvooJeQEI)
 
 ### My antivirus says the installer is a virus. Is it a virus?
 
