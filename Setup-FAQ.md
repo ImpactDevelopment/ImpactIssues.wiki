@@ -8,7 +8,7 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 ### Is there a video tutorial?
 
-[Windows Tutorial](https://youtu.be/i6Wr7t5lF3I)
+[Windows Tutorial](https://www.youtube.com/watch?v=QP6CN-1JYYE)
 
 [General Tutorial](https://www.youtube.com/watch?v=k_29vgkPUbk)
 
