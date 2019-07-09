@@ -6,9 +6,11 @@ Download the installer from the [site](https://impactdevelopment.github.io).
 
 If you are on Windows, **please** download the Windows only version of the installer.
 
-### Is there a video tutorial?
+### Is there a video tutorial on how to install Impact?
 
 [Windows Tutorial](https://www.youtube.com/watch?v=QP6CN-1JYYE)
+
+[Mac OSX Tutorial](https://www.youtube.com/watch?v=BBO0v4eq95k)
 
 [General Tutorial](https://www.youtube.com/watch?v=k_29vgkPUbk)
 
