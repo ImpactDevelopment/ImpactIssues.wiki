@@ -1,10 +1,8 @@
-
-
-**[Click here for a video tutorial](https://youtu.be/BBO0v4eq95k)**
-
 ![](https://imgur.com/OgIsWo4.jpg)
 
 If you run into this issue, there are three possible ways to get around it.
+
+**[Click here for a video tutorial](https://youtu.be/BBO0v4eq95k)**
 
 1. Instead of opening the .jar by double clicking, right click the file (control+click) and select Open, like this ![](https://imgur.com/PGLKP2E.jpg)
 
