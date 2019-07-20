@@ -58,7 +58,7 @@ Put 'em [here](https://github.com/impactdevelopment/impactclient/issues).
 
 Look at the number of open bugs. Seriously take a look its [here](https://github.com/impactdevelopment/impactclient/issues?q=is%3Aopen+is%3Aissue+label%3ABug). Every single one of those occurs on normal Impact without Forge or any other mods, and so every single one of those is more important than some weird incompatibility where something doesn't work perfectly when you have literally dozens of other mods installed. 
 
-For this reason, any issue that only occurs on Forge will be closed immediately. Sorry.
+For this reason, any issue that only occurs on Forge will be closed immediately. Sorry. (There are few exceptions to this policy)
 
 ### Come on, [insert client here] has it! Can't you just skid it?
 
