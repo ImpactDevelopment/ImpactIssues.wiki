@@ -16,7 +16,9 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 ### The download is stuck at 100%
 
-This is a browser issue, try a different one. Specifically, try using Edge instead of Chrome.
+This is an issue where your browser's download scanner is stalled, try a different one.
+
+Specifically, try using Edge instead of Chrome.
 
 ### My antivirus says the installer is a virus. Is it a virus?
 
