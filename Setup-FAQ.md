@@ -28,6 +28,10 @@ No.
 
 Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after Adfly.
 
+### I'm on Mac and Finder won't let me open the installer
+
+[[Opening the installer on Mac]]
+
 ### I have downloaded your installer. What do I do with it?
 
 Run it. Don't drag it into Minecraft, **don't open it with Winrar**, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
@@ -39,10 +43,6 @@ I'm sorry I can't help you with that. See previous question.
 ### I have opened your installer jar with WinRAR and I am determined to make this work without installing Java
 
 Have fun
-
-### I'm on Mac and it won't let me open the installer
-
-[[Opening the installer on Mac]]
 
 ### Forge?
 
