@@ -63,3 +63,14 @@ Hit Delay     | `off`     | toggle | Use 1.9 style attack delay
 TPS Sync      | `off`     | toggle | Sync the hit delay with the server TPS
 TriggerBot    | `on`      |menutogg| AutoClick when looking at enemies
 Keybind       | `NONE`    | key    | The key to toggle Autoclicker
+
+## Auto Totem
+
+Automatically put T.O.U.s in your offhand
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Counter       | `on`      | toggle | Show number of totems in your module list
+Smart         | `off`     | toggle | Equip totem when at risk of death (buggy)
+Visible       | `on`      | toggle | Show in HUD array list when enabled
+Keybind       | `NONE`    | key    | Key to activate Auto Totem
