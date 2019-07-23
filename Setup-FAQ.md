@@ -50,6 +50,10 @@ I'm sorry I can't help you with that. See previous question.
 
 Have fun
 
+### Where did the Baritone drop-down menu go? It used to be in the installer. Is Baritone no longer included?
+
+Baritone is still included absolutely. All that was removed was your option to choose a specific Baritone version, as that was causing problems. (it just forces the latest release, which you should have done anyway)
+
 ### Forge?
 
 Minecraft 1.12.2 w/ Impact 4.6 only. Use the installer.
