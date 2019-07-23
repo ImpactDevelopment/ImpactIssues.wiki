@@ -38,3 +38,13 @@ Option        | default   |type    | description
 Size Increase | `0.35`    | slider | The amount to increase the size of the hitbox by.
 Visible       | `on`      | toggle | Show in the HUD array list when enabled
 Keybind       | `NONE`    | key    | The key to toggle HitBox
+
+## Anti Bot
+
+Prevents targeting bots
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Mode          | `AAC`     | toggle | The Anti-Cheat type
+Visible       | `on`      | toggle | Show in the HUD array list when enabled
+Keybind       | `NONE`    | key    | The key to toggle Anti Bot
