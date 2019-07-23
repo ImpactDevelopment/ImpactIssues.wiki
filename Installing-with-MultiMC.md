@@ -1,4 +1,4 @@
-# Instruction for installing Impact with MultiMC
+# Installing with MultiMC
 
 There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) available too, however we recomend you still read this section thoroughly.
 
