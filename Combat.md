@@ -48,3 +48,18 @@ Option        | default   |type    | description
 Mode          | `AAC`     | toggle | The Anti-Cheat type
 Visible       | `on`      | toggle | Show in the HUD array list when enabled
 Keybind       | `NONE`    | key    | The key to toggle Anti Bot
+
+## Auto Clicker
+
+Automatically clicks for you
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Sword         | `on`      | toggle | Only Auto-click while holding a sword
+Jitter        | `off`     | toggle | Simulates jitter-clicking
+Hold          | `off`     | toggle | Mouse must be held down for auto-clicking to happen
+Item Use      | `on`      | toggle | Allows Auto-Click to work while using an item
+Hit Delay     | `off`     | toggle | Use 1.9 style attack delay
+TPS Sync      | `off`     | toggle | Sync the hit delay with the server TPS
+TriggerBot    | `on`      |menutogg| AutoClick when looking at enemies
+Keybind       | `NONE`    | key    | The key to toggle Autoclicker
