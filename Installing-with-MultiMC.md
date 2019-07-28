@@ -19,16 +19,18 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 
 ```json
 {
+    "fileId": "me.zero.clarinet.Impact",
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "mcVersion": "1.12.2",
+    "name": "Impact 4.7",
+    "order": 10,
+    "version": "1.12.2-Impact_4.7",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
-    "formatVersion": 1,
-    "libraries": [
-        {
-            "name": "net.minecraft:launchwrapper:1.12"
-        },
-        {
+    "+libraries": [
+    {
       "name": "com.github.ImpactDevelopment:Impact:4.7.2-1.12.2",
       "downloads": {
         "artifact": {
@@ -39,15 +41,7 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
         }
       }
     },
-        {
-            "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
-            "url": "https://impactdevelopment.github.io/maven/"
-        },
-        {
-            "name": "pw.knx:feather:1.0-R1",
-            "url": "https://impactdevelopment.github.io/maven/"
-        },
-        {
+    {
       "name": "cabaletta:baritone-api:1.2.8",
       "downloads": {
         "artifact": {
@@ -58,48 +52,106 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
         }
       }
     },
-        {
-            "name": "com.github.ZeroMemes:Alpine:1.8",
-            "url": "https://impactdevelopment.github.io/maven/"
-        },
-        {
-            "name": "club.minnced:java-discord-rpc:2.0.1",
-            "url": "https://jcenter.bintray.com/"
-        },
-        {
-            "name": "club.minnced:discord-rpc-release:v3.3.0",
-            "url": "https://jcenter.bintray.com/"
-        },
-        {
-            "downloads": {
-                "artifact": {
-                    "path": "org/spongepowered/mixin/0.7.10-SNAPSHOT/0.7.10-SNAPSHOT.jar",
-                    "sha1": "62282bd6b2a4a3b3a068e4900309858d91187df3",
-                    "size": 1017668,
-                    "url": "https://repo.spongepowered.org/maven/org/spongepowered/mixin/0.7.10-SNAPSHOT/mixin-0.7.10-20180611.151716-1.jar"
-                }
-            },
-            "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT"
-        },
-        {
-            "name": "net.jodah:typetools:0.5.0",
-            "url": "https://repo.maven.apache.org/maven2/"
-        },
-        {
-            "name": "org.ow2.asm:asm-all:5.2",
-            "url": "http://repo1.maven.org/maven2/"
+    {
+      "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
+      "downloads": {
+        "artifact": {
+          "path": "com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar",
+          "sha1": "d1d3856e7d9ba0c43f6d6a1d488cdd35e5098127",
+          "size": 9938,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar"
         }
-    ],
-    "mainClass": "net.minecraft.launchwrapper.Launch",
-    "name": "Impact 4.7.2",
-    "requires": [
-        {
-            "equals": "1.12.2",
-            "uid": "net.minecraft"
+      }
+    },
+    {
+      "name": "com.github.ZeroMemes:Alpine:1.8",
+      "downloads": {
+        "artifact": {
+          "path": "com/github/ZeroMemes/Alpine/1.8/Alpine-1.8.jar",
+          "sha1": "dc6480b5df4f275d7f07a1c86079b653606d4547",
+          "size": 11163,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ZeroMemes/Alpine/1.8/Alpine-1.8.jar"
         }
-    ],
-    "uid": "me.zero.clarinet.Impact",
-    "version": "1.12.2-Impact_4.7.2"
+      }
+    },
+    {
+      "name": "net.jodah:typetools:0.5.0",
+      "downloads": {
+        "artifact": {
+          "path": "net/jodah/typetools/0.5.0/typetools-0.5.0.jar",
+          "sha1": "f61380c805c48c98305157e2543ca0bfc91583fe",
+          "size": 11800,
+          "url": "https://repo.maven.apache.org/maven2/net/jodah/typetools/0.5.0/typetools-0.5.0.jar"
+        }
+      }
+    },
+    {
+      "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
+      "downloads": {
+        "artifact": {
+          "path": "org/spongepowered/mixin/0.7.11-SNAPSHOT/mixin-0.7.11-SNAPSHOT.jar",
+          "sha1": "7a670207bdb97db418118ad1e9bb42424ff3776d",
+          "size": 1017668,
+          "url": "https://impactdevelopment.github.io/maven/org/spongepowered/mixin/0.7.11-SNAPSHOT/mixin-0.7.11-SNAPSHOT.jar"
+        }
+      }
+    },
+    {
+      "name": "com.github.ImpactDevelopment:Installer:0.5.4",
+      "downloads": {
+        "artifact": {
+          "path": "com/github/ImpactDevelopment/Installer/0.5.4/Installer-0.5.4.jar",
+          "sha1": "209e740dd35bdb6abc76d825a8c7d809a07b7085",
+          "size": 1634680,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.5.4/Installer-0.5.4.jar"
+        }
+      }
+    },
+    {
+      "name": "club.minnced:java-discord-rpc:2.0.1",
+      "downloads": {
+        "artifact": {
+          "path": "club/minnced/java-discord-rpc/2.0.1/java-discord-rpc-2.0.1.jar",
+          "sha1": "ead41bb260edbf8dd93fad38f0a85b52d6da844c",
+          "size": 7194,
+          "url": "https://impactdevelopment.github.io/maven/club/minnced/java-discord-rpc/2.0.1/java-discord-rpc-2.0.1.jar"
+        }
+      }
+    },
+    {
+      "name": "net.minecraft:launchwrapper:1.12",
+      "downloads": {
+        "artifact": {
+          "path": "net/minecraft/launchwrapper/1.12/launchwrapper-1.12.jar",
+          "sha1": "111e7bea9c968cdb3d06ef4632bf7ff0824d0f36",
+          "size": 32999,
+          "url": "https://libraries.minecraft.net/net/minecraft/launchwrapper/1.12/launchwrapper-1.12.jar"
+        }
+      }
+    },
+    {
+      "name": "org.ow2.asm:asm-all:5.2",
+      "downloads": {
+        "artifact": {
+          "path": "org/ow2/asm/asm-all/5.2/asm-all-5.2.jar",
+          "sha1": "2ea49e08b876bbd33e0a7ce75c8f371d29e1f10a",
+          "size": 247787,
+          "url": "http://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
+        }
+      }
+    },
+    {
+      "name": "club.minnced:discord-rpc-release:v3.3.0",
+      "downloads": {
+        "artifact": {
+          "path": "club/minnced/discord-rpc-release/v3.3.0/discord-rpc-release-v3.3.0.jar",
+          "sha1": "df54530ca097f94abc9a28d3b5153d8828a3f5b5",
+          "size": 609446,
+          "url": "https://impactdevelopment.github.io/maven/club/minnced/discord-rpc-release/v3.3.0/discord-rpc-release-v3.3.0.jar"
+        }
+      }
+    }
+    ]
 }
 
 ```
