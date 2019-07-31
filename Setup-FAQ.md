@@ -56,7 +56,7 @@ Baritone is still included absolutely. All that was removed was your option to c
 
 ### Forge?
 
-Minecraft 1.12.2 w/ Impact 4.6 only. Use the installer.
+Minecraft 1.12.2 w/ Impact 4.6 or 4.7.* only. Use the installer.
 
 ### MultiMC?
 
