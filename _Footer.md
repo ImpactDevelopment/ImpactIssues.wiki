@@ -1,1 +1,1 @@
-dafuq is this footer edit? xd
+buy teeworlds for free at teeworlds.com xd
