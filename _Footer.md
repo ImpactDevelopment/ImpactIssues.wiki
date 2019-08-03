@@ -1,1 +1,1 @@
-buy teeworlds for free at teeworlds.com xd
+official impact discord at https://discord.gg/YFhR2Ab
