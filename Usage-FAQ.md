@@ -10,10 +10,6 @@ You can click and drag the panes around. Toggle things with left click, and expa
 
 Each module and setting has a tooltip explaining what it does. This wiki has some pages too, there's a page for each pane.
 
-### Where is entity speed?
-
-Under Riding, which is on the Movement pane.
-
 ### How do I add blocks to X Ray? How do I add blocks to Search?
 
 `.xray add diamond_ore`
@@ -42,9 +38,13 @@ If you need to type a message beginning with `#` you need to disable that prefix
 
 (spoiler: you probably want `:cancel`)
 
-### I die when I hit water. :cry:
- 
-Its `Anti Hunger` and will be fixed in the next release. It only happens on certain servers / anticheats. Changing the mode can help. Turn off that module, or don't walk into water.
+### Where is Anti Knockback
+
+It's called Velocity, which is under Movement.
+
+### Where is entity speed?
+
+Under Riding, which is under Movement.
 
 ### I need help using the client (but it's not a bug or a new feature suggestion.)
 
