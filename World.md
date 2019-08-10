@@ -6,7 +6,7 @@ Fill will completely fill the square area selected and Wall will place a wall ar
 
 Option       | default   | type     | description
  :---        | :---      | :---     | :---
-Mode         | `fill`    | menutogg | Switches between the modes 'fill' and 'wall'
+Mode         | `Fill`    | menutogg | Switches between the modes 'fill' and 'wall'
 Delay        | `50.0`    | slider   | Delay between placing of blocks
 Visible      | `on`      | toggle   | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key      | The key to open the ClickGUI
