@@ -14,6 +14,10 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 [Linux Tutorial](https://youtu.be/XPLvooJeQEI)
 
+### I don't want to do your Adfly.
+
+Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after Adfly.
+
 ### The download is stuck at 100%
 
 This is an issue where your browser's download scanner is stalled, try a different one.
@@ -29,10 +33,6 @@ No.
 [Here](https://www.virustotal.com/gui/file/79c069fb57f62122b3ad05a4b8282e7c3f4124041495adb6b91770dae6211ec3/detection) is the clean VirusTotal scan for the installer .jar.
 
 [Here](https://www.virustotal.com/gui/file/ec9beca2c8dd3158b129908c94a533384c296cfa89dc77c146b4972a25940a46/detection) is the scan for the .exe. It triggers McAfee only, since it is a jar that downloads and installs files (which is the entire point).
-
-### I don't want to do your Adfly.
-
-Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after Adfly.
 
 ### I'm on Mac and Finder won't let me open the installer
 
