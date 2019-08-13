@@ -76,7 +76,7 @@ Minecraft 1.12.2 w/ Impact 4.6 or 4.7.* only. Use the installer.
 
 ### 👶😭 I don't want to run your installer can I just have the json/jar?
 
-For licensing reasons the jar must be built at install time, the combined binary can't be up for download. The jsons are still on the site under old versions but you Really shouldn't use them.
+For licensing reasons the jar must be built at install time, the combined binary can't be up for download.
 
 ### None of that helped me =(
 
