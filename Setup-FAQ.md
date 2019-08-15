@@ -16,7 +16,7 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 ### I don't want to do your Adfly.
 
-Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true&skip=github) is the link after Adfly.
+Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after Adfly.
 
 ### The download is stuck at 100%
 
