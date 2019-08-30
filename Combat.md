@@ -74,3 +74,41 @@ Counter       | `on`      | toggle | Show number of totems in your module list
 Smart         | `off`     | toggle | Equip totem when at risk of death (buggy)
 Visible       | `on`      | toggle | Show in HUD array list when enabled
 Keybind       | `NONE`    | key    | Key to activate Auto Totem
+
+## Auto Weapon
+
+Automatically sets the best weapon to your hand when you attack an entity
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Visible       | `on`      | toggle | Show in HUD array list when enabled
+Keybind       | `NONE`    | key    | Key to activate Auto Totem
+
+## Bow Aimbot
+
+Aims at target entity with a bow
+
+Option       | default   |type    | description
+:---         | :---      | :---   | :---
+Teammates    | `off`     | toggle | Whether or not to target teammates
+Invisible    | `off`     | toggle | Whether or not to target invisible players
+Sleeping     | `off`     | toggle | Whether or not to target sleeping players
+Friends      | `off `    | toggle | Whether or not to target players on your friends list
+Player       | `on `     | toggle | Whether or not to target players
+Hostile      | `on`      | toggle | Whether or not to target hostile mobs
+Passive      | `on`      | toggle | Whether or not to target passive mobs
+FOV          | `360.0`   | slider | How close an entity has to be to the crosshair to be targeted
+Visible      | `on`      | toggle | Show in the HUD array list when enabled
+Keybind      | `NONE`    | key    | The key to toggle Aimbot
+
+## Criticals
+
+Increases the chance of critical hits
+
+Option       | default   |type     | description
+:---         | :---      | :---    | :---
+mode         | Packet    | menutog | Switches between `Packet`, `Jump` and `Mini jump` options. `Packet` send the critical packet to the server to trick it into believing you, `Jump` makes you jump whenever you attack to naturally get a critical and `Mini jump` makes you only jump part of a block to get the same effect
+Particles    | true      | toggle | toggles if it renders the critical particles or not
+Visible      | `on`      | toggle | Show in the HUD array list when enabled
+Keybind      | `NONE`    | key    | The key to toggle Aimbot
+
