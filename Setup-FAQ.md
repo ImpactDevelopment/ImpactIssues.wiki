@@ -2,7 +2,7 @@ Frequently Asked Questions about installing and setting up the client. If you ha
 
 ### How do I install it?
 
-Download the installer from the [site](https://impactdevelopment.github.io).
+Download the installer from the [site](https://impactclient.net).
 
 If you are on Windows, **please** download the Windows only version of the installer.
 
@@ -16,7 +16,7 @@ If you are on Windows, **please** download the Windows only version of the insta
 
 ### I don't want to do your Adfly.
 
-Okay [here](https://impactdevelopment.github.io/?brady-money-grubbing-completed=true) is the link after Adfly.
+Okay [here](https://impactclient.net/?brady-money-grubbing-completed=true) is the link after Adfly.
 
 ### The download is stuck at 100%
 
@@ -68,11 +68,11 @@ Minecraft 1.12.2 w/ Impact 4.6 or 4.7.* only. Use the installer.
 
 ### How do I donate?
 
-[Here](https://impactdevelopment.github.io/#donate).
+[Here](https://impactclient.net/#donate).
 
 ### Where is changelog? How do I know what is new?
 
-[Here](https://impactdevelopment.github.io/changelog).
+[Here](https://impactclient.net/changelog).
 
 ### 👶😭 I don't want to run your installer can I just have the json/jar?
 
