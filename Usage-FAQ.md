@@ -2,7 +2,9 @@ Frequently Asked Questions about how to use the client. Look at the [[Setup FAQ]
 
 ### How do I start?  / ClickGUI won't open! / I can't toggle mods.
 
-Once you're in game, open up `ClickGUI`. By default, this is bound to Right Shift. If this is changed somehow you can run `.bind clickgui rshift` in chat to reset it. To open up `ClickGUI` once without a keybind, run `.t clickgui` in chat.
+Once you're in game, open up `ClickGUI`. By default, this is bound to Right Shift. If this is changed somehow you can run `.bind clickgui rshift` in chat to reset it.
+
+To open up `ClickGUI` once without a keybind, run `.t clickgui` in chat. Alternatively you can access `ClickGUI` via the minecraft menus: from either the Pause menu _or_ the Main Menu, go to `Impact`->`ClickGUI`.
 
 You can click and drag the panes around. Toggle things with left click, and expand things with right click. Many of the modules have suboptions.
 
