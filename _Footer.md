@@ -1,1 +1,1 @@
-official impact discord at https://discord.gg/YFhR2Ab
+official impact discord at https://discord.gg/E3mfFJz
