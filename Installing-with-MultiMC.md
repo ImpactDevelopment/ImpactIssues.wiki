@@ -31,13 +31,13 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
     ],
     "+libraries": [
     {
-      "name": "com.github.ImpactDevelopment:Impact:4.7.2-1.12.2",
+      "name": "com.github.ImpactDevelopment:Impact:4.7.3-1.12.2",
       "downloads": {
         "artifact": {
-          "path": "com/github/ImpactDevelopment/Impact/4.7.2-1.12.2/Impact-4.7.2-1.12.2.jar",
-          "sha1": "57ece968d697b20acd51a5a8b6f6448b77b81aec",
-          "size": 3246893,
-          "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.7.2-1.12.2/Impact-4.7.2-1.12.2.jar"
+          "path": "com/github/ImpactDevelopment/Impact/4.7.3-1.12.2/Impact-4.7.3-1.12.2.jar",
+          "sha1": "b22089a41baa4ec0966c6a64ed5a7188a33df1b7",
+          "size": 3274837,
+          "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.7.3-1.12.2/Impact-4.7.3-1.12.2.jar"
         }
       }
     },
