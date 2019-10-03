@@ -62,6 +62,10 @@ Look at the number of open bugs. Seriously take a look its [here](https://github
 
 For this reason, any issue that only occurs on Forge will be closed immediately. Sorry. (There are few exceptions to this policy)
 
+### Inventory move doesn't work on 1.12.2 Forge
+
+Correct, it does not. Since you're on Forge anyway, just add some other Forge mod to allow it there are like millions.
+
 ### Come on, [insert client here] has it! Can't you just skid it?
 
 No
