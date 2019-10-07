@@ -24,9 +24,11 @@ Settings for Baritone are under Movement -> Baritone. This controls the behavior
 
 [Baritone chat control usage](https://github.com/cabaletta/baritone/blob/master/USAGE.md)
 
-### Only one side of X Ray is rendering on 1.13.2 :sob:
+### X-Ray doesn't work in 1.13 or 1.14 with OptiFine
 
-Reinstall with no Optifine.
+Reinstall with no OptiFine.
+
+This is one of those things that the installer warned you about with `OptiFine can sometimes cause visual glitches in Impact; only include it if you need it.` lol
 
 ### I want to type a message in chat beginning with `.` or `#`
 
