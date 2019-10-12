@@ -173,24 +173,24 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.1-1.12.2",
+        "name": "com.github.ImpactDevelopment:Impact:4.8.1-1.13.2",
         "downloads": {
           "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.1-1.12.2/Impact-4.8.1-1.12.2.jar",
-            "sha1": "3e062fca1890819e1788a33bda7f8a852fcb9398",
-            "size": 3337214,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.1-1.12.2/Impact-4.8.1-1.12.2.jar"
+            "path": "com/github/ImpactDevelopment/Impact/4.8.1-1.13.2/Impact-4.8.1-1.13.2.jar",
+            "sha1": "5335aee023986d51988e31bd888a543fcb99ef40",
+            "size": 3338467,
+            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.1-1.13.2/Impact-4.8.1-1.13.2.jar"
           }
         }
       },
       {
-        "name": "cabaletta:baritone-api:1.2.10",
+        "name": "cabaletta:baritone-api:1.3.5",
         "downloads": {
           "artifact": {
-            "path": "cabaletta/baritone-api/1.2.10/baritone-api-1.2.10.jar",
-            "sha1": "827278f5b17279baaaecd127458c59ad1906bd2a",
-            "size": 437759,
-            "url": "https://github.com/cabaletta/baritone/releases/download/v1.2.10/baritone-api-1.2.10.jar"
+            "path": "cabaletta/baritone-api/1.3.5/baritone-api-1.3.5.jar",
+            "sha1": "d9405b884bd263ec3d27a7701d25a5c5f0aec5a4",
+            "size": 440808,
+            "url": "https://github.com/cabaletta/baritone/releases/download/v1.3.5/baritone-api-1.3.5.jar"
           }
         }
       },
