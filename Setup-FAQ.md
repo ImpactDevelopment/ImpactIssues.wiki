@@ -4,7 +4,7 @@ Frequently Asked Questions about installing and setting up the client. If you ha
 
 Download the installer from the [site](https://impactclient.net).
 
-If you are on Windows, **please** download the Windows only version of the installer.
+If you are on Windows, **please** download the Windows only version of the installer (unless you would be running it with JRE 12 in which case download the .jar)
 
 ### Is there a video tutorial on how to install Impact?
 
