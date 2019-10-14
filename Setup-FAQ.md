@@ -38,6 +38,10 @@ No.
 
 [[Opening the installer on Mac]]
 
+### I'm on Linux and I can't run the installer / the client crashes immediately
+
+Make sure you're running Java 8. (this isn't an issue on Mac or Windows since Minecraft bundles a JRE of that version)
+
 ### I have downloaded your installer. What do I do with it?
 
 Run it. Don't drag it into Minecraft, **don't open it with Winrar**, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
