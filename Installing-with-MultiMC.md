@@ -5,39 +5,39 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 ## Then follow these installation steps
 
 1. Open [MultiMC](https://multimc.org/)
-2. Create a **New Instance** using version the corresponding minecraft version (i.e. 1.12.2, 1.13.2 or 1.14.4), name it `Impact 4.8.1`
+2. Create a **New Instance** using version the corresponding minecraft version (i.e. 1.12.2, 1.13.2 or 1.14.4), name it `Impact 4.8.2`
 3. Right click on instance and click *Edit Instance*
 4. Go to the _Version_ tab
 5. Click *Add Empty*
-6. Choose name `Impact 4.8.1` and uuid `me.zero.clarinet.Impact`
-7. Select `Impact 4.8.1` and click *Edit* on right side
+6. Choose name `Impact 4.8.2` and uuid `me.zero.clarinet.Impact`
+7. Select `Impact 4.8.2` and click *Edit* on right side
 8. Type `Ctrl+A` and `Del` to remove any exiting contents
 9. Paste the content of the corresponding drop down:
 
 
-<details> <summary><strong>Impact 4.8.1 for 1.12.2</strong></summary>
+<details> <summary><strong>Impact 4.8.2 for 1.12.2</strong></summary>
 
 ```json
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.12.2",
-    "name": "Impact 4.8.1",
+    "name": "Impact 4.8.2",
     "order": 10,
-    "version": "1.12.2-Impact_4.8.1",
+    "version": "1.12.2-Impact_4.8.2",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.1-1.12.2",
+        "name": "com.github.ImpactDevelopment:Impact:4.8.2-1.12.2",
         "downloads": {
           "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.1-1.12.2/Impact-4.8.1-1.12.2.jar",
-            "sha1": "3e062fca1890819e1788a33bda7f8a852fcb9398",
-            "size": 3337214,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.1-1.12.2/Impact-4.8.1-1.12.2.jar"
+            "path": "com/github/ImpactDevelopment/Impact/4.8.2-1.12.2/Impact-4.8.2-1.12.2.jar",
+            "sha1": "5ab9f91e0726f724dd0e7dcd1a4d23149639eeec",
+            "size": 3346991,
+            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.2-1.12.2/Impact-4.8.2-1.12.2.jar"
           }
         }
       },
@@ -86,6 +86,39 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
+      "name": "io.jsonwebtoken:jjwt-api:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar",
+          "sha1": "52e888d8424d3c788e23fedfbfc65ce36830ab1a",
+          "size": 74090,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-impl:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar",
+          "sha1": "49cf3b0b6f10eb024104ae39c111c1fd0cd3be64",
+          "size": 69390,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-orgjson:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar",
+          "sha1": "0ebc35fc2cf1d28a6d649f1b3bbe412a00f215ac",
+          "size": 7339,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar"
+        }
+      }
+    },
+    {
       "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
       "downloads": {
         "artifact": {
@@ -97,13 +130,13 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
-      "name": "com.github.ImpactDevelopment:Installer:0.7.3",
+      "name": "com.github.ImpactDevelopment:Installer:0.7.5",
       "downloads": {
         "artifact": {
-          "path": "com/github/ImpactDevelopment/Installer/0.7.3/Installer-0.7.3.jar",
-          "sha1": "e228a70b6439b23d7b17c3b1e1b25a643f3caf5f",
-          "size": 2189502,
-          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.7.3/Installer-0.7.3.jar"
+          "path": "com/github/ImpactDevelopment/Installer/0.7.5/Installer-0.7.5.jar",
+          "sha1": "4acae0c29c9ece527a8fdc049d14be5776a280c0",
+          "size": 2189782,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.7.5/Installer-0.7.5.jar"
         }
       }
     },
@@ -129,6 +162,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
         }
       }
     },
+    {
+  "name": "org.json:json:20190722",
+  "downloads": {
+    "artifact": {
+      "path": "org/json/json/20190722/json-20190722.jar",
+      "sha1": "07bce7bacf0ab5e9f894d307a3de8b7f540064d5",
+      "size": 65003,
+      "url": "https://repo.maven.apache.org/maven2/org/json/json/20190722/json-20190722.jar"
+    }
+  }
+},
     {
       "name": "org.ow2.asm:asm-all:5.2",
       "downloads": {
@@ -157,29 +201,29 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 
 </details>
 
-<details> <summary><strong>Impact 4.8.1 for 1.13.2</strong></summary>
+<details> <summary><strong>Impact 4.8.2 for 1.13.2</strong></summary>
 
 ```json
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.13.2",
-    "name": "Impact 4.8.1",
+    "name": "Impact 4.8.2",
     "order": 10,
-    "version": "1.13.2-Impact_4.8.1",
+    "version": "1.13.2-Impact_4.8.2",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.1-1.13.2",
+        "name": "com.github.ImpactDevelopment:Impact:4.8.2-1.13.2",
         "downloads": {
           "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.1-1.13.2/Impact-4.8.1-1.13.2.jar",
-            "sha1": "5335aee023986d51988e31bd888a543fcb99ef40",
-            "size": 3338467,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.1-1.13.2/Impact-4.8.1-1.13.2.jar"
+            "path": "com/github/ImpactDevelopment/Impact/4.8.2-1.13.2/Impact-4.8.2-1.13.2.jar",
+            "sha1": "6cb1029daf119b63e355035d26d0e5e34a16eed3",
+            "size": 3344698,
+            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.2-1.13.2/Impact-4.8.2-1.13.2.jar"
           }
         }
       },
@@ -239,6 +283,39 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
+  "name": "io.jsonwebtoken:jjwt-api:0.10.7",
+  "downloads": {
+    "artifact": {
+      "path": "io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar",
+      "sha1": "52e888d8424d3c788e23fedfbfc65ce36830ab1a",
+      "size": 74090,
+      "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar"
+    }
+  }
+},
+{
+  "name": "io.jsonwebtoken:jjwt-impl:0.10.7",
+  "downloads": {
+    "artifact": {
+      "path": "io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar",
+      "sha1": "49cf3b0b6f10eb024104ae39c111c1fd0cd3be64",
+      "size": 69390,
+      "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar"
+    }
+  }
+},
+{
+  "name": "io.jsonwebtoken:jjwt-orgjson:0.10.7",
+  "downloads": {
+    "artifact": {
+      "path": "io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar",
+      "sha1": "0ebc35fc2cf1d28a6d649f1b3bbe412a00f215ac",
+      "size": 7339,
+      "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar"
+    }
+  }
+},
+    {
       "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
       "downloads": {
         "artifact": {
@@ -250,13 +327,13 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
-      "name": "com.github.ImpactDevelopment:Installer:0.7.3",
+      "name": "com.github.ImpactDevelopment:Installer:0.7.5",
       "downloads": {
         "artifact": {
-          "path": "com/github/ImpactDevelopment/Installer/0.7.3/Installer-0.7.3.jar",
-          "sha1": "e228a70b6439b23d7b17c3b1e1b25a643f3caf5f",
-          "size": 2189502,
-          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.7.3/Installer-0.7.3.jar"
+          "path": "com/github/ImpactDevelopment/Installer/0.7.5/Installer-0.7.5.jar",
+          "sha1": "4acae0c29c9ece527a8fdc049d14be5776a280c0",
+          "size": 2189782,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.7.5/Installer-0.7.5.jar"
         }
       }
     },
@@ -283,6 +360,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
+      "name": "org.json:json:20190722",
+      "downloads": {
+        "artifact": {
+          "path": "org/json/json/20190722/json-20190722.jar",
+          "sha1": "07bce7bacf0ab5e9f894d307a3de8b7f540064d5",
+          "size": 65003,
+          "url": "https://repo.maven.apache.org/maven2/org/json/json/20190722/json-20190722.jar"
+        }
+      }
+    },
+    {
       "name": "club.minnced:discord-rpc-release:v3.3.0",
       "downloads": {
         "artifact": {
@@ -298,40 +386,40 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 ```
 </details>
 
-<details> <summary><strong>Impact 4.8.1 for 1.14.4</strong></summary>
+<details> <summary><strong>Impact 4.8.2 for 1.14.4</strong></summary>
 
 ```json 
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.14.4",
-    "name": "Impact 4.8.1",
+    "name": "Impact 4.8.2",
     "order": 10,
-    "version": "1.14.4-Impact_4.8.1",
+    "version": "1.14.4-Impact_4.8.2",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.1-1.14.4",
+        "name": "com.github.ImpactDevelopment:Impact:4.8.2-1.14.4",
         "downloads": {
           "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.1-1.14.4/Impact-4.8.1-1.14.4.jar",
-            "sha1": "5a1006049db7fc0d873e8aad0f2bbe0630d052d0",
-            "size": 3292895,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.1-1.14.4/Impact-4.8.1-1.14.4.jar"
+            "path": "com/github/ImpactDevelopment/Impact/4.8.2-1.14.4/Impact-4.8.2-1.14.4.jar",
+            "sha1": "2a71cb7b4fa21f12145d0d55c72d4a5084f47daa",
+            "size": 3302200,
+            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.2-1.14.4/Impact-4.8.2-1.14.4.jar"
           }
         }
       },
       {
-        "name": "cabaletta:baritone-api:1.4.2",
+        "name": "cabaletta:baritone-api:1.4.3",
         "downloads": {
           "artifact": {
-            "path": "cabaletta/baritone-api/1.4.2/baritone-api-1.4.2.jar",
-            "sha1": "91cac131268e9f996df2f9aac5a95aa7df12394d",
-            "size": 435973,
-            "url": "https://github.com/cabaletta/baritone/releases/download/v1.4.2/baritone-api-1.4.2.jar"
+            "path": "cabaletta/baritone-api/1.4.3/baritone-api-1.4.3.jar",
+            "sha1": "32b9df65983a2130ed1f013b8da698ac46907f21",
+            "size": 435911,
+            "url": "https://github.com/cabaletta/baritone/releases/download/v1.4.3/baritone-api-1.4.3.jar"
           }
         }
       },
@@ -380,6 +468,39 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
+      "name": "io.jsonwebtoken:jjwt-api:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar",
+          "sha1": "52e888d8424d3c788e23fedfbfc65ce36830ab1a",
+          "size": 74090,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-impl:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar",
+          "sha1": "49cf3b0b6f10eb024104ae39c111c1fd0cd3be64",
+          "size": 69390,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-orgjson:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar",
+          "sha1": "0ebc35fc2cf1d28a6d649f1b3bbe412a00f215ac",
+          "size": 7339,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar"
+        }
+      }
+    },
+    {
       "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
       "downloads": {
         "artifact": {
@@ -391,13 +512,13 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
-      "name": "com.github.ImpactDevelopment:Installer:0.7.3",
+      "name": "com.github.ImpactDevelopment:Installer:0.7.5",
       "downloads": {
         "artifact": {
-          "path": "com/github/ImpactDevelopment/Installer/0.7.3/Installer-0.7.3.jar",
-          "sha1": "e228a70b6439b23d7b17c3b1e1b25a643f3caf5f",
-          "size": 2189502,
-          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.7.3/Installer-0.7.3.jar"
+          "path": "com/github/ImpactDevelopment/Installer/0.7.5/Installer-0.7.5.jar",
+          "sha1": "4acae0c29c9ece527a8fdc049d14be5776a280c0",
+          "size": 2189782,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/Installer/0.7.5/Installer-0.7.5.jar"
         }
       }
     },
@@ -420,6 +541,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "sha1": "2ea49e08b876bbd33e0a7ce75c8f371d29e1f10a",
           "size": 247787,
           "url": "http://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
+        }
+      }
+    },
+    {
+      "name": "org.json:json:20190722",
+      "downloads": {
+        "artifact": {
+          "path": "org/json/json/20190722/json-20190722.jar",
+          "sha1": "07bce7bacf0ab5e9f894d307a3de8b7f540064d5",
+          "size": 65003,
+          "url": "https://repo.maven.apache.org/maven2/org/json/json/20190722/json-20190722.jar"
         }
       }
     },
