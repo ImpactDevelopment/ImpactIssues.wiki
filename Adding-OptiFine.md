@@ -6,7 +6,7 @@ Impact Installer will detect any OptiFine versions you have installed, and will 
 
 Be sure to install an OptiFine version matching the minecraft version you wish to use Impact on, _before_ running the Impact Installer.
 
-<img width="500" alt="Example installer" src="https://i.imgur.com/Gk3dA7U.png">
+<img width="500" alt="Example installer" src="https://i.imgur.com/tfoWI3W.png">
 
 # Manually adding OptiFine into Impact
 
