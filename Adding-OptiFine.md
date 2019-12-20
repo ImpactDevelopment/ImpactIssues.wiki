@@ -18,7 +18,7 @@ See [[Installation]]
 
 ## Download optifine here
 
-You can find it [here](optifine.net)
+You can find it [here](https://optifine.net/)
 
 ## Run the optifine installer
 
