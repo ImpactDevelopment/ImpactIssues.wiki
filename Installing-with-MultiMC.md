@@ -386,29 +386,29 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 ```
 </details>
 
-<details> <summary><strong>Impact 4.8.2 for 1.14.4</strong></summary>
+<details> <summary><strong>Impact 4.8.3 for 1.14.4</strong></summary>
 
 ```json 
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.14.4",
-    "name": "Impact 4.8.2",
+    "name": "Impact 4.8.3",
     "order": 10,
-    "version": "1.14.4-Impact_4.8.2",
+    "version": "1.14.4-Impact_4.8.3",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.2-1.14.4",
+        "name": "com.github.ImpactDevelopment:Impact:4.8.3-1.14.4",
         "downloads": {
           "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.2-1.14.4/Impact-4.8.2-1.14.4.jar",
-            "sha1": "2a71cb7b4fa21f12145d0d55c72d4a5084f47daa",
-            "size": 3302200,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.2-1.14.4/Impact-4.8.2-1.14.4.jar"
+            "path": "com/github/ImpactDevelopment/Impact/4.8.3-1.14.4/Impact-4.8.3-1.14.4.jar",
+            "sha1": "4b2cd0f347469a9f39f7b797158667d7d0d440e9",
+            "size": 3343649,
+            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.3-1.14.4/Impact-4.8.3-1.14.4.jar"
           }
         }
       },
@@ -434,15 +434,15 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           }
         }
       },
-    {
-      "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
-      "downloads": {
-        "artifact": {
-          "path": "com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar",
-          "sha1": "d1d3856e7d9ba0c43f6d6a1d488cdd35e5098127",
-          "size": 9938,
-          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar"
-        }
+      {
+        "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
+        "downloads": {
+          "artifact": {
+            "path": "com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar",
+            "sha1": "d1d3856e7d9ba0c43f6d6a1d488cdd35e5098127",
+            "size": 9938,
+            "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar"
+          }
       }
     },
     {
@@ -556,6 +556,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
+      "name": "net.impactclient:feather:1.0-3.2",
+      "downloads": {
+        "artifact": {
+          "path": "net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar",
+          "sha1": "3546f9ff75a59fb1dcbb2dec4a2d490b62c5713c",
+          "size": 28708,
+          "url": "https://impactdevelopment.github.io/maven/net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar"
+        }
+      }
+    },
+    {
       "name": "club.minnced:discord-rpc-release:v3.3.0",
       "downloads": {
         "artifact": {
@@ -564,6 +575,7 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "size": 609446,
           "url": "https://impactdevelopment.github.io/maven/club/minnced/discord-rpc-release/v3.3.0/discord-rpc-release-v3.3.0.jar"
         }
+        
       }
     }
   ]
