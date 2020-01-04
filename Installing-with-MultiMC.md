@@ -5,53 +5,54 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 ## Then follow these installation steps
 
 1. Open [MultiMC](https://multimc.org/)
-2. Create a **New Instance** using version the corresponding minecraft version (i.e. 1.12.2, 1.13.2 or 1.14.4), name it `Impact 4.8.2`
+2. Create a **New Instance** using version the corresponding minecraft version (i.e. 1.12.2, 1.13.2 or 1.14.4), name it `Impact 4.8.3`
 3. Right click on instance and click *Edit Instance*
 4. Go to the _Version_ tab
 5. Click *Add Empty*
-6. Choose name `Impact 4.8.2` and uuid `me.zero.clarinet.Impact`
-7. Select `Impact 4.8.2` and click *Edit* on right side
+6. Choose name `Impact 4.8.3` and uuid `me.zero.clarinet.Impact`
+7. Select `Impact 4.8.3` and click *Edit* on right side
 8. Type `Ctrl+A` and `Del` to remove any exiting contents
 9. Paste the content of the corresponding drop down:
 
 
-<details> <summary><strong>Impact 4.8.2 for 1.12.2</strong></summary>
+<details> <summary><strong>Impact 4.8.3 for 1.12.2</strong></summary>
 
 ```json
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.12.2",
-    "name": "Impact 4.8.2",
+    "name": "Impact 4.8.3",
     "order": 10,
-    "version": "1.12.2-Impact_4.8.2",
+    "version": "1.12.2-Impact_4.8.3",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.2-1.12.2",
-        "downloads": {
-          "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.2-1.12.2/Impact-4.8.2-1.12.2.jar",
-            "sha1": "5ab9f91e0726f724dd0e7dcd1a4d23149639eeec",
-            "size": 3346991,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.2-1.12.2/Impact-4.8.2-1.12.2.jar"
-          }
-        }
-      },
-      {
-        "name": "cabaletta:baritone-api:1.2.10",
-        "downloads": {
-          "artifact": {
-            "path": "cabaletta/baritone-api/1.2.10/baritone-api-1.2.10.jar",
-            "sha1": "827278f5b17279baaaecd127458c59ad1906bd2a",
-            "size": 437759,
-            "url": "https://github.com/cabaletta/baritone/releases/download/v1.2.10/baritone-api-1.2.10.jar"
-          }
-        }
-      },
+  	      "name": "com.github.ImpactDevelopment:Impact:4.8.3-1.12.2",
+  	      "downloads": {
+  	        "artifact": {
+  	          "path": "com/github/ImpactDevelopment/Impact/4.8.3-1.12.2/Impact-4.8.3-1.12.2.jar",
+  	          "sha1": "c42f80b59d7dcf2cd4180ab3311ab2ac4712ef3b",
+  	          "size": 3343355,
+  	          "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.3-1.12.2/Impact-4.8.3-1.12.2.jar"
+
+  	        }
+  	      }
+  	    },
+  	    {
+  	      "name": "cabaletta:baritone-api:1.2.10",
+  	      "downloads": {
+  	        "artifact": {
+  	          "path": "cabaletta/baritone-api/1.2.10/baritone-api-1.2.10.jar",
+  	          "sha1": "827278f5b17279baaaecd127458c59ad1906bd2a",
+  	          "size": 437759,
+  	          "url": "https://github.com/cabaletta/baritone/releases/download/v1.2.10/baritone-api-1.2.10.jar"
+  	        }
+  	      }
+  	    },
     {
       "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
       "downloads": {
@@ -71,6 +72,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "sha1": "dc6480b5df4f275d7f07a1c86079b653606d4547",
           "size": 11163,
           "url": "https://impactdevelopment.github.io/maven/com/github/ZeroMemes/Alpine/1.8/Alpine-1.8.jar"
+        }
+      }
+    },
+    {
+      "name": "net.impactclient:feather:1.0-2.9",
+      "downloads": {
+        "artifact": {
+          "path": "net/impactclient/feather/1.0-2.9/feather-1.0-2.9.jar",
+          "sha1": "c55bd3bc55822bf38d3ef1a7ddf747d780ca38df",
+          "size": 28661,
+          "url": "https://impactdevelopment.github.io/maven/net/impactclient/feather/1.0-2.9/feather-1.0-2.9.jar"
         }
       }
     },
@@ -201,43 +213,43 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 
 </details>
 
-<details> <summary><strong>Impact 4.8.2 for 1.13.2</strong></summary>
+<details> <summary><strong>Impact 4.8.3 for 1.13.2</strong></summary>
 
 ```json
 {
     "fileId": "me.zero.clarinet.Impact",
     "mainClass": "net.minecraft.launchwrapper.Launch",
     "mcVersion": "1.13.2",
-    "name": "Impact 4.8.2",
+    "name": "Impact 4.8.3",
     "order": 10,
-    "version": "1.13.2-Impact_4.8.2",
+    "version": "1.13.2-Impact_4.8.3",
     "+tweakers": [
         "clientapi.load.ClientTweaker",
         "baritone.launch.BaritoneTweaker"
     ],
     "+libraries": [
       {
-        "name": "com.github.ImpactDevelopment:Impact:4.8.2-1.13.2",
-        "downloads": {
-          "artifact": {
-            "path": "com/github/ImpactDevelopment/Impact/4.8.2-1.13.2/Impact-4.8.2-1.13.2.jar",
-            "sha1": "6cb1029daf119b63e355035d26d0e5e34a16eed3",
-            "size": 3344698,
-            "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.2-1.13.2/Impact-4.8.2-1.13.2.jar"
-          }
-        }
-      },
-      {
-        "name": "cabaletta:baritone-api:1.3.5",
-        "downloads": {
-          "artifact": {
-            "path": "cabaletta/baritone-api/1.3.5/baritone-api-1.3.5.jar",
-            "sha1": "d9405b884bd263ec3d27a7701d25a5c5f0aec5a4",
-            "size": 440808,
-            "url": "https://github.com/cabaletta/baritone/releases/download/v1.3.5/baritone-api-1.3.5.jar"
-          }
-        }
-      },
+     "name": "com.github.ImpactDevelopment:Impact:4.8.3-1.13.2",
+     "downloads": {
+       "artifact": {
+         "path": "com/github/ImpactDevelopment/Impact/4.8.3-1.13.2/Impact-4.8.3-1.13.2.jar",
+         "sha1": "2e5f39c5c6f0b305b60001cfe9fe92a7b4b943df",
+         "size": 3347720,
+         "url": "https://github.com/ImpactDevelopment/ImpactReleases/releases/download/4.8.3-1.13.2/Impact-4.8.3-1.13.2.jar"
+       }
+     }
+   },
+   {
+     "name": "cabaletta:baritone-api:1.3.5",
+     "downloads": {
+       "artifact": {
+         "path": "cabaletta/baritone-api/1.3.5/baritone-api-1.3.5.jar",
+         "sha1": "d9405b884bd263ec3d27a7701d25a5c5f0aec5a4",
+         "size": 440808,
+         "url": "https://github.com/cabaletta/baritone/releases/download/v1.3.5/baritone-api-1.3.5.jar"
+       }
+     }
+   },
     {
       "name": "net.minecraft:launchwrapper:1.12",
       "downloads": {
@@ -272,6 +284,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
+      "name": "net.impactclient:feather:1.0-3.2",
+      "downloads": {
+        "artifact": {
+          "path": "net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar",
+          "sha1": "3546f9ff75a59fb1dcbb2dec4a2d490b62c5713c",
+          "size": 28708,
+          "url": "https://impactdevelopment.github.io/maven/net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar"
+        }
+      }
+    },
+    {
       "name": "net.jodah:typetools:0.5.0",
       "downloads": {
         "artifact": {
@@ -283,38 +306,49 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
-  "name": "io.jsonwebtoken:jjwt-api:0.10.7",
-  "downloads": {
-    "artifact": {
-      "path": "io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar",
-      "sha1": "52e888d8424d3c788e23fedfbfc65ce36830ab1a",
-      "size": 74090,
-      "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar"
-    }
-  }
-},
-{
-  "name": "io.jsonwebtoken:jjwt-impl:0.10.7",
-  "downloads": {
-    "artifact": {
-      "path": "io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar",
-      "sha1": "49cf3b0b6f10eb024104ae39c111c1fd0cd3be64",
-      "size": 69390,
-      "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar"
-    }
-  }
-},
-{
-  "name": "io.jsonwebtoken:jjwt-orgjson:0.10.7",
-  "downloads": {
-    "artifact": {
-      "path": "io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar",
-      "sha1": "0ebc35fc2cf1d28a6d649f1b3bbe412a00f215ac",
-      "size": 7339,
-      "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar"
-    }
-  }
-},
+      "name": "io.jsonwebtoken:jjwt-api:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar",
+          "sha1": "52e888d8424d3c788e23fedfbfc65ce36830ab1a",
+          "size": 74090,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-api:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar",
+          "sha1": "52e888d8424d3c788e23fedfbfc65ce36830ab1a",
+          "size": 74090,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-api/0.10.7/jjwt-api-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-impl:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar",
+          "sha1": "49cf3b0b6f10eb024104ae39c111c1fd0cd3be64",
+          "size": 69390,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-impl/0.10.7/jjwt-impl-0.10.7.jar"
+        }
+      }
+    },
+    {
+      "name": "io.jsonwebtoken:jjwt-orgjson:0.10.7",
+      "downloads": {
+        "artifact": {
+          "path": "io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar",
+          "sha1": "0ebc35fc2cf1d28a6d649f1b3bbe412a00f215ac",
+          "size": 7339,
+          "url": "https://repo.maven.apache.org/maven2/io/jsonwebtoken/jjwt-orgjson/0.10.7/jjwt-orgjson-0.10.7.jar"
+        }
+      }
+    },
     {
       "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
       "downloads": {
@@ -434,15 +468,15 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           }
         }
       },
-      {
-        "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
-        "downloads": {
-          "artifact": {
-            "path": "com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar",
-            "sha1": "d1d3856e7d9ba0c43f6d6a1d488cdd35e5098127",
-            "size": 9938,
-            "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar"
-          }
+    {
+      "name": "com.github.ImpactDevelopment:SimpleTweaker:1.2",
+      "downloads": {
+        "artifact": {
+          "path": "com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar",
+          "sha1": "d1d3856e7d9ba0c43f6d6a1d488cdd35e5098127",
+          "size": 9938,
+          "url": "https://impactdevelopment.github.io/maven/com/github/ImpactDevelopment/SimpleTweaker/1.2/SimpleTweaker-1.2.jar"
+        }
       }
     },
     {
@@ -453,6 +487,17 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "sha1": "dc6480b5df4f275d7f07a1c86079b653606d4547",
           "size": 11163,
           "url": "https://impactdevelopment.github.io/maven/com/github/ZeroMemes/Alpine/1.8/Alpine-1.8.jar"
+        }
+      }
+    },
+    {
+      "name": "net.impactclient:feather:1.0-3.2",
+      "downloads": {
+        "artifact": {
+          "path": "net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar",
+          "sha1": "3546f9ff75a59fb1dcbb2dec4a2d490b62c5713c",
+          "size": 28708,
+          "url": "https://impactdevelopment.github.io/maven/net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar"
         }
       }
     },
@@ -556,17 +601,6 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
       }
     },
     {
-      "name": "net.impactclient:feather:1.0-3.2",
-      "downloads": {
-        "artifact": {
-          "path": "net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar",
-          "sha1": "3546f9ff75a59fb1dcbb2dec4a2d490b62c5713c",
-          "size": 28708,
-          "url": "https://impactdevelopment.github.io/maven/net/impactclient/feather/1.0-3.2/feather-1.0-3.2.jar"
-        }
-      }
-    },
-    {
       "name": "club.minnced:discord-rpc-release:v3.3.0",
       "downloads": {
         "artifact": {
@@ -575,7 +609,6 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "size": 609446,
           "url": "https://impactdevelopment.github.io/maven/club/minnced/discord-rpc-release/v3.3.0/discord-rpc-release-v3.3.0.jar"
         }
-        
       }
     }
   ]
@@ -586,3 +619,4 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
 
 10. Save the file
 11. Click Run and you should see Impact launch :smiley:
+ 
