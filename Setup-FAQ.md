@@ -48,7 +48,7 @@ Run it. Don't drag it into Minecraft, **don't open it with Winrar**, don't add i
 
 ### I have downloaded a jar. I don't care that it's called `installer`. My instincts are telling me to put it in `.minecraft/mods` and I can't control myself!!
 
-I'm sorry I can't help you with that. See previous question.
+-_-
 
 ### I have opened your installer jar with WinRAR and I am determined to make this work without installing Java
 
