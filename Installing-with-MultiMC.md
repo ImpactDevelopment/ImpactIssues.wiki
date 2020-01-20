@@ -192,7 +192,7 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "path": "org/ow2/asm/asm-all/5.2/asm-all-5.2.jar",
           "sha1": "2ea49e08b876bbd33e0a7ce75c8f371d29e1f10a",
           "size": 247787,
-          "url": "http://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
         }
       }
     },
@@ -389,7 +389,7 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "path": "org/ow2/asm/asm-all/5.2/asm-all-5.2.jar",
           "sha1": "2ea49e08b876bbd33e0a7ce75c8f371d29e1f10a",
           "size": 247787,
-          "url": "http://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
         }
       }
     },
@@ -585,7 +585,7 @@ There is a [Video tutorial](https://www.youtube.com/watch?v=KbiA8Xoy6TU) availab
           "path": "org/ow2/asm/asm-all/5.2/asm-all-5.2.jar",
           "sha1": "2ea49e08b876bbd33e0a7ce75c8f371d29e1f10a",
           "size": 247787,
-          "url": "http://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
+          "url": "https://repo1.maven.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar"
         }
       }
     },
