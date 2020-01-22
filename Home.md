@@ -5,7 +5,9 @@ Welcome to the start of the community documentation process! Please add document
 Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` format. External links should use [normal markdown format][md-links].
 
 ## Table of Contents
-* [[FAQ]]
+* FAQ
+  - [[Setup FAQ]]
+  - [[Usage FAQ]]
 * [[Installation]]
   - [[Using Impact with MultiMC | Installing-with-MultiMC]]
   - [[Adding LiteLoader]]
