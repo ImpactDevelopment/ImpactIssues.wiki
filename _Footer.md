@@ -1,1 +1,1 @@
-official impact discord at https://discord.gg/E3mfFJz
+Join the [official impact discord](https://discord.gg/JA397mC) today!
