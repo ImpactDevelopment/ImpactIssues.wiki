@@ -52,7 +52,7 @@ Under Riding, which is under Movement.
 
 ### I need help using the client (but it's not a bug or a new feature suggestion.)
 
-`#help` on the [discord](https://discord.gg/E3mfFJz).
+`#help` on the [discord](https://discord.gg/JA397mC).
 
 ### I have a bug report or a new feature suggestion.
 
