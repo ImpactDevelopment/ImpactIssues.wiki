@@ -1,0 +1,1 @@
+You can chat with us on [our discord](https://discord.gg/JA397mC)!
