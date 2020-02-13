@@ -84,4 +84,4 @@ For licensing reasons the jar must be built at install time, the combined binary
 
 ### None of that helped me =(
 
-Ask in `#help` on the [discord](https://discord.gg/JA397mC).
+Ask in `#help` on the [discord](https://impactclient.net/discord.html).
