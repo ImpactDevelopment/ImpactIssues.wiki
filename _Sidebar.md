@@ -1,1 +1,1 @@
-Chat with us on [our discord](https://discord.gg/JA397mC) 😃 
+Chat with us on [our discord](https://impactclient.net/discord.html) 😃 
