@@ -11,3 +11,5 @@ The same window will come up, but now there is an Open option next to Cancel, li
 3. If that doesn't work, open Terminal.app and paste in `~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home/bin/java -jar ~/Downloads/ImpactInstaller-0.8.2.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
 
 4. If that doesn't work, open Terminal.app and paste in `JAVA_HOME=~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home java -jar ~/Downloads/ImpactInstaller-0.8.2.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
+
+5. If that doesn't work, open Terminal.app and paste in `JAVA_HOME=~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home ~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home/bin/java -jar ~/Downloads/ImpactInstaller-0.8.2.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
