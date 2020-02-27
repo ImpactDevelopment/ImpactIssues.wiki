@@ -109,8 +109,7 @@ HitBox increases the size of the hitbox of all entities
 Option        | default   |type    | description
  :---         | :---      | :---   | :---
 Debug Boxes   | `on`      | toggle | Shows the expanded hitboxes with the F3 + B debug command
-Size Increase | `0.35`    | slider | The amount to increase the size of the hitbox by (Player,Hostile,Passive
-seperate sliders/toggle)
+Size Increase | `0.35`    | slider | The amount to increase the size of the hitbox by (seperate toggle/slider for passives, hostiles and players)
 Visible       | `on`      | toggle | Show in the HUD array list when enabled
 Keybind       | `NONE`    | key    | The key to toggle HitBox
 
