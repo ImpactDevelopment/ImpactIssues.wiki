@@ -29,16 +29,6 @@ Auto Replace | `on`      | toggle | Whether or not to replace current armor with
 Visible      | `on`      | toggle | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key    | The key to toggle Auto Armor
 
-## HitBox
-
-HitBox increases the size of the hitbox on all entities
-
-Option        | default   |type    | description
- :---         | :---      | :---   | :---
-Size Increase | `0.35`    | slider | The amount to increase the size of the hitbox by.
-Visible       | `on`      | toggle | Show in the HUD array list when enabled
-Keybind       | `NONE`    | key    | The key to toggle HitBox
-
 ## Anti Bot
 
 Prevents targeting bots
@@ -107,8 +97,35 @@ Increases the chance of critical hits
 
 Option       | default   |type     | description
 :---         | :---      | :---    | :---
-mode         | Packet    | menutog | Switches between `Packet`, `Jump` and `Mini jump` options. `Packet` send the critical packet to the server to trick it into believing you, `Jump` makes you jump whenever you attack to naturally get a critical and `Mini jump` makes you only jump part of a block to get the same effect
+mode         | Packet    | menutog | Switches between `Packet`, `Jump` and `Mini jump` options. `Packet` sends the critical packet to the server to trick it into believing you, `Jump` makes you jump whenever you attack to naturally get a critical and `Mini jump` makes you only jump part of a block to get the same effect
 Particles    | true      | toggle | toggles if it renders the critical particles or not
 Visible      | `on`      | toggle | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key    | The key to toggle Aimbot
 
+## HitBox
+
+HitBox increases the size of the hitbox of all entities
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Debug Boxes   | `on`      | toggle | Shows the expanded hitboxes with the F3 + B debug command
+Size Increase | `0.35`    | slider | The amount to increase the size of the hitbox by (Player,Hostile,Passive
+seperate sliders/toggle)
+Visible       | `on`      | toggle | Show in the HUD array list when enabled
+Keybind       | `NONE`    | key    | The key to toggle HitBox
+
+## Hunt
+
+Uses baritone pathing to track and follow entities automatically, best with Killaura.
+
+Option        | default   |type    | description
+ :---         | :---      | :---   | :---
+Teammates     | `off`     | toggle | Whether or not to target teammates
+Invisible     | `off`     | toggle | Whether or not to target invisible entities
+Sleeping      | `off`     | toggle | Whether or not to target sleeping entities
+Friends       | `off`     | toggle | Whether or not to target players tagged as friends
+Player        | `on`      | toggle | Whether or not to target players
+Hostile       | `on`      | toggle | Whether or not to target hostile entities
+Passive       | `on`      | toggle | Whether or not to target passive entities
+Visible       | `on`      | toggle | Show in the HUD array list when enabled
+Keybind       | `NONE`    | key    | Set a key to toggle Hunt
