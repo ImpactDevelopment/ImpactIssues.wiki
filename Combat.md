@@ -4,15 +4,15 @@ Aimbot automatically moves your crosshair towards a targeted entity. Not to be c
 
 Option       | default   | type   | description
  :---        | :---      | :---   | :---
-Walls        | `on`      | toggle | Whether or not to target entities through walls
-Safe         | `on`      | toggle | Whether or not to disable aura when you respawn
-Teammates    | `off`     | toggle | Whether or not to target teammates
-Invisible    | `off`     | toggle | Whether or not to target invisible players
-Sleeping     | `off`     | toggle | Whether or not to target sleeping players
-Friends      | `off `    | toggle | Whether or not to target players on your friends list
-Player       | `on `     | toggle | Whether or not to target players
-Hostile      | `on`      | toggle | Whether or not to target hostile mobs
-Passive      | `on`      | toggle | Whether or not to target passive mobs
+Walls        | `on`      | toggle | Targets entities through walls
+Safe         | `on`      | toggle | Targets aura when you respawn
+Teammates    | `off`     | toggle | Targets teammates
+Invisible    | `off`     | toggle | Targets invisible players
+Sleeping     | `off`     | toggle | Targets sleeping players
+Friends      | `off `    | toggle | Targets players on your friends list
+Player       | `on `     | toggle | Targets players
+Hostile      | `on`      | toggle | Targets hostile mobs
+Passive      | `on`      | toggle | Targets passive mobs
 Range        | `4.25`    | slider | Maximum distance from an entity to the player for ignite to target it
 FOV          | `360.0`   | slider | How close an entity has to be to the crosshair to be targeted
 Visible      | `on`      | toggle | Show in the HUD array list when enabled
@@ -80,13 +80,13 @@ Aims at target entity with a bow
 
 Option       | default   |type    | description
 :---         | :---      | :---   | :---
-Teammates    | `off`     | toggle | Whether or not to target teammates
-Invisible    | `off`     | toggle | Whether or not to target invisible players
-Sleeping     | `off`     | toggle | Whether or not to target sleeping players
-Friends      | `off `    | toggle | Whether or not to target players on your friends list
-Player       | `on `     | toggle | Whether or not to target players
-Hostile      | `on`      | toggle | Whether or not to target hostile mobs
-Passive      | `on`      | toggle | Whether or not to target passive mobs
+Teammates    | `off`     | toggle | Targets teammates
+Invisible    | `off`     | toggle | Targets invisible players
+Sleeping     | `off`     | toggle | Targets sleeping players
+Friends      | `off `    | toggle | Targets players on your friends list
+Player       | `on `     | toggle | Targets players
+Hostile      | `on`      | toggle | Targets hostile mobs
+Passive      | `on`      | toggle | Targets passive mobs
 FOV          | `360.0`   | slider | How close an entity has to be to the crosshair to be targeted
 Visible      | `on`      | toggle | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key    | The key to toggle Aimbot
@@ -135,13 +135,13 @@ Uses baritone pathing to track and follow entities automatically, best with Kill
 
 Option        | default   |type    | description
  :---         | :---      | :---   | :---
-Teammates     | `off`     | toggle | Whether or not to target teammates
-Invisible     | `off`     | toggle | Whether or not to target invisible entities
-Sleeping      | `off`     | toggle | Whether or not to target sleeping entities
-Friends       | `off`     | toggle | Whether or not to target players tagged as friends
-Player        | `on`      | toggle | Whether or not to target players
-Hostile       | `on`      | toggle | Whether or not to target hostile entities
-Passive       | `on`      | toggle | Whether or not to target passive entities
+Teammates     | `off`     | toggle | Targets teammates
+Invisible     | `off`     | toggle | Targets invisible entities
+Sleeping      | `off`     | toggle | Targets sleeping entities
+Friends       | `off`     | toggle | Targets players tagged as friends
+Player        | `on`      | toggle | Targets players
+Hostile       | `on`      | toggle | Targets hostile entities
+Passive       | `on`      | toggle | Targets passive entities
 Visible       | `on`      | toggle | Show in the HUD array list when enabled
 Keybind       | `NONE`    | key    | Set a key to toggle Hunt
 
@@ -161,13 +161,13 @@ Block         | `on`      | toggle | Automatically blocks between swings to redu
 Safe          | `on`      | toggle | Automatically disables KA when you respawn
 NoSwing       | `off`     | toggle | Disables hand/sword swing-animation client side
 Lock View     | `off`     | toggle | Syncs client-side view angle to the server angle. Can help with certain anticheat.
-Teammates     | `off`     | toggle | Whether or not to target teammates
-Invisible     | `off`     | toggle | Whether or not to target invisible entities
-Sleeping      | `off`     | toggle | Whether or not to target sleeping entities
-Friends       | `off`     | toggle | Whether or not to target friend tagged entities
-Player        | `on`      | toggle | Whether or not to target players
-Hostile       | `on`      | toggle | Whether or not to target hostile entities
-Passive       | `on`      | toggle | Whether or not to target passive entities
+Teammates     | `off`     | toggle | Targets teammates
+Invisible     | `off`     | toggle | Targets invisible entities
+Sleeping      | `off`     | toggle | Targets sleeping entities
+Friends       | `off`     | toggle | Targets friend tagged entities
+Player        | `on`      | toggle | Targets players
+Hostile       | `on`      | toggle | Targets hostile entities
+Passive       | `on`      | toggle | Targets passive entities
 APS           | `12.0`    | slider | Attacks inflicted each second in APS modes
 APS Deviation | `0.0`     | slider | Adds deviation to the base APS
 Range         | `4.25`    | slider | Distance targets will be attacked from
@@ -198,12 +198,12 @@ Option        | default   |type    | description
  :---         | :---      | :---   | :---
 Teammates     | `off`     | toggle | Whether or not to target teammates
 Safe          | `on`      | toggle | Automatically disables SA when you respawn
-Invisible     | `off`     | toggle | Whether or not to target invisible entities
-Sleeping      | `off`     | toggle | Whether or not to target sleeping entities
-Friends       | `off`     | toggle | Whether or not to target friend tagged entities
-Player        | `on`      | toggle | Whether or not to target players
-Hostile       | `on`      | toggle | Whether or not to target hostile entities
-Passive       | `on`      | toggle | Whether or not to target passive entities
+Invisible     | `off`     | toggle | Targets invisible entities
+Sleeping      | `off`     | toggle | Targets sleeping entities
+Friends       | `off`     | toggle | Targets friend tagged entities
+Player        | `on`      | toggle | Targets players
+Hostile       | `on`      | toggle | Targets hostile entities
+Passive       | `on`      | toggle | Targets passive entities
 SideButton    | `on`      | toggle | Only activates when mouse's side button is held down
 Range         | `5.0`     | slider | Range at which SA starts aiming at
 FOV           | `125`     | slider | "Field of view" in which SA will start aiming at entities
