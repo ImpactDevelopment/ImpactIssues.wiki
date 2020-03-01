@@ -190,7 +190,7 @@ Random       | `0-40`    | Random value added to switch delay (default: `0`)
 Visible      | `on/off`  | Show in the HUD array list when enabled
 Keybind      | `<key>`    | Set a key to toggle Pot
 
-##SmoothAim
+## SmoothAim
 
 More "legit" form of Aimbot, making crosshair travel to target less snappy and instant.
 
