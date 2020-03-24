@@ -8,6 +8,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 * FAQ
   - [[Setup FAQ]]
   - [[Usage FAQ]]
+  - [[Common Issues FAQ]]
 * [[Installation]]
   - [[Using Impact with MultiMC | Installing-with-MultiMC]]
   - [[Adding LiteLoader]]
