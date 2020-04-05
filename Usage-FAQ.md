@@ -18,6 +18,8 @@ Each module and setting has a tooltip explaining what it does. This wiki has som
 
 `.search add ender_chest`
 
+You can also use the respective GUIs under the `Impact` menu (**not** ClickGUI). Go to `Esc -> Impact -> Search|Xray`.
+
 ### Baritone?
 
 Settings for Baritone are under Movement -> Baritone. This controls the behavior of the modules Auto Walk, Auto Mine, and Hunt, as well as Baritone's chat controlled features (such as `.b click` and `.b farm`). Freecam can be used at the same time as any of these (and is very worth trying out).
