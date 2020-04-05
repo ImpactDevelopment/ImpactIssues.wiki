@@ -18,7 +18,7 @@ Each module and setting has a tooltip explaining what it does. This wiki has som
 
 `.search add ender_chest`
 
-You can also use the respective GUIs under the `Impact` menu (**not** ClickGUI). Go to `Esc -> Impact -> Search|Xray`.
+You can also use the respective GUIs under the `Impact` menu (**not** ClickGUI): from either the Pause menu _or_ the Main Menu, go to `Impact`->`Xray|Search`.
 
 ### Baritone?
 
