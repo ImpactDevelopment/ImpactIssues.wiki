@@ -45,3 +45,19 @@ NOTE: You can use `Ctrl+A` followed by `Ctrl+C` to copy the generated JSON code
 10. Save the file
 11. Click Run and you should see Impact launch :smiley:
  
+## Adding OptiFine for 1.14.4
+
+**Impact Installer's optifine json not working so set optifine version to none**
+
+1. Have Minecraft 1.14.4 installed on the default MC launcher.
+1. Run the OptiFine installer and extract, then move the extracted JAR to your instance's libraries folder and remove the "_MOD" suffix from the filename.
+1. Run the OptiFine installer again but now Install OptiFine for default MC launcher.
+1. Go to %appdata%\.minecraft\libraries\optifine\launchwrapper-of\2.1 and copy the JAR to your instance's libraries folder.
+1. Go to the Version tab for your instance in MultiMC.
+1. Add Empty
+1. Name: OptiFine
+1. uid: optifine.Optifine
+1. Edit it
+1. Paste the following into the file (if your optifine version isn't same change line 13, 15 and 27 )
+
+[**Click for Lines**](https://raw.githubusercontent.com/Cazcez/not-for-u/9f60b67132575d53770e02836afa3a47442af21a/optifine.Optifine.json)
