@@ -1,14 +1,16 @@
 ## Using the installer
 
-The easiest way to install Impact is by using the [Installer](/ImpactDevelopment/Installer). From the [Installer's Releases page](/ImpactDevelopment/Installer/releases) you can download the latest version of the installer. You should click on the `.jar` file in the `Assets` section of the latest release, for example:
+The easiest way to install Impact is by using the [Installer](/ImpactDevelopment/Installer). From the [Installer's Releases page](/ImpactDevelopment/Installer/releases) you can download the latest version of the installer. You should click on the `.jar` or the `.exe` file (depending on which OS you have) in the `Assets` section of the latest release, for example:
 
-<img width="500" alt="Example download" src="https://i.imgur.com/r0vmY7R.png">
+<img width="500" alt="Example download" src="https://i.imgur.com/dLrvyFh.png">
 
-Once you have downloaded the Installer jar, you need to run it with Java 1.8 or newer, so make sure you have [Java] installed first! It will run and look something like this:
+Once you have downloaded the `.jar` Installer, you need to run it with Java 1.8 or newer, so make sure you have [Java] installed first! 
+For `.exe` Installer, execute the file.
+It will run and look something like this:
 
-<img width="500" alt="Example installer" src="https://i.imgur.com/OHCzlem.png">
+<img width="500" alt="Example installer" src="https://imgur.com/TJlkZSu.png">
 
-Simply select the Minecraft, Impact and Baritone versions you wish to install and click the `Install` button. If compatible OptiFine versions have already been installed, you will be able to create a profile that makes use of one of them. See [[Adding OptiFine]] for more detail.
+Simply select the Minecraft and Impact versions you wish to install and click the `Install` button. If compatible OptiFine versions have already been installed, you will be able to create a profile that makes use of one of them. See [[Adding OptiFine]] for more detail.
 
 ## Manually installing
 
