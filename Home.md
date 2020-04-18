@@ -13,6 +13,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
   - [[Using Impact with MultiMC | Installing-with-MultiMC]]
   - [[Adding LiteLoader]]
   - [[Adding OptiFine]]
+  - [[Opening the installer on Mac]]
 * Mods
   - [[Combat]]
     + [[Aimbot|Combat#aimbot]]
