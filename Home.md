@@ -139,5 +139,5 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 * Commands
   - [[Spammer]]
 
-* External Links
+* External Links | 
   Turn Impact/Baritone into a PVP bot with this simple tutorial from ToxicDevv - https://github.com/ToxicDevv
