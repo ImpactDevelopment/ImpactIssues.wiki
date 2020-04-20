@@ -140,4 +140,4 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
   - [[Spammer]]
 
 * External Links | 
-  Turn Impact/Baritone into a PVP bot with this simple tutorial from ToxicDevv - https://github.com/ToxicDevv
+  Turn Impact/Baritone into a PVP bot with this simple tutorial from ToxicDevv - https://github.com/ToxicDevv/BaritonePVP
