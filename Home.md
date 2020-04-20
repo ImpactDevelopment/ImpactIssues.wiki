@@ -142,7 +142,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 * Tutorials and Tips
   - [Turn Impact/Baritone into a PVP bot with this simple tutorial][baritone-pvp] from [ToxicDevv][toxicdevv]
 
-<!-- External links (for better Markdown organization) -->
+<!-- External links (for better Markdown organization), don't be a dumbo and remove -->
 [md-links]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links "Markdown link formats"
 [baritone-pvp]: https://github.com/ToxicDevv/BaritonePVP
 [toxicdevv]: https://github.com/ToxicDevv
