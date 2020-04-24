@@ -26,7 +26,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 	+ [[BowAimbot|Combat#bowaimbot]]
 	+ [[Criticals|Combat#criticals]]
 	+ [[Crystal Aura|Combat#crystal-aura]]
-	+ [[Hunt[See bottom for advanced options]|Combat#hunt]]
+	+ [[Hunt|Combat#hunt]]
 	+ [[Kill Aura|Combat#kill-aura]]
 	+ [[Pot|Combat#pot]]
 	+ [[SmoothAim|Combat#smoothaim]]
