@@ -30,9 +30,9 @@ No.
 
 [Here](https://github.com/ImpactDevelopment/Installer) is the source code which you can build for yourself.
 
-[Here](https://www.virustotal.com/gui/file/619fc506dc9d95bbf447e872c6ec30fda2b2ed2cace07f3fac0b368526ef23e4/detection) is the clean VirusTotal scan for the installer .jar.
+[Here](https://www.virustotal.com/gui/file/48d5cda3da28632baf529fa982e634872cdb7f69dd0999b6126fdb4c4de70282/detection) is the clean VirusTotal scan for the installer `.jar`.
 
-[Here](https://www.virustotal.com/gui/file/15bb706cd5ca32b2d5f3191ecd7496a7c840fba3abb6e3283f97e45072a874f5/detection) is the scan for the .exe. It triggers McAfee only, since it is a jar that downloads and installs files (which is the entire point).
+[Here](https://www.virustotal.com/gui/file/00638b0fbbb70f5dd240cb4b89e69c03959a1f122ddf612032a50af674d48be6/detection) is the scan for the `.exe`. It triggers McAfee only, since it is a jar that downloads and installs files (which is the entire point).
 
 ### I'm on Mac and Finder won't let me open the installer
 
