@@ -4,7 +4,7 @@ The easiest way to install Impact is by using the [Installer](/ImpactDevelopment
 
 <img width="500" alt="Example download" src="https://i.imgur.com/dLrvyFh.png">
 
-Once you have downloaded the `.jar` Installer, you need to run it with Java 1.8 or newer, so make sure you have [Java] installed first! 
+Once you have downloaded the `.jar` Installer, you need to run it with Java 1.8 (also known as Java 8) or newer, so make sure you have [Java] installed first! 
 For the `.exe` Installer, execute the file.
 It will run and look something like this:
 
