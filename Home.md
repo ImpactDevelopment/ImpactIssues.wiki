@@ -4,6 +4,9 @@ Welcome to the start of the community documentation process! Please add document
 
 Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` format. External links should use [normal markdown format][md-links].
 
+### ⚠ Important notice for nightly users
+If you experience crashes in nightly version higher than `nightly-20200527`, please use `nightly-20200527` or earlier/stable versions. 
+
 ## Table of Contents
 * FAQ
   - [[Setup FAQ]]
