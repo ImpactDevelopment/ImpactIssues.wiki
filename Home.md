@@ -5,7 +5,8 @@ Welcome to the start of the community documentation process! Please add document
 Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` format. External links should use [normal markdown format][md-links].
 
 ### ⚠ Important notice for nightly users
-If you experience crashes in nightly version higher than `nightly-20200527`, please use `nightly-20200527` or earlier/stable versions. 
+If you have OptiFine installed, please open the ClickGUI before entering a world and change the Capes settings to something other than `Optifine`.  
+If you have Impact 1.12.2 with OptiFine installed, reinstall Impact without OptiFine installed.
 
 ## Table of Contents
 * FAQ
