@@ -4,9 +4,9 @@ Welcome to the start of the community documentation process! Please add document
 
 Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` format. External links should use [normal markdown format][md-links].
 
-### ⚠ Important notice for nightly users
-If you have OptiFine installed, please open the ClickGUI before entering a world and change the Capes settings to something other than `Optifine`.  
-If you have Impact 1.12.2 with OptiFine installed, reinstall Impact without OptiFine installed.
+### ⚠ Important notice for Installer 0.9.1 users
+To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  
+No, Impact Forge is not available to non-1.12.2 versions, hence the errors.
 
 ## Table of Contents
 * FAQ
