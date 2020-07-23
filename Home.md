@@ -7,7 +7,7 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 ### ⚠ Important notice for Installer 0.9.1 users
 To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  
 No, Impact Forge is not available to non-1.12.2 versions, hence the errors.  
-Or better yet, use version 0.9.0
+Or better yet, use Installer 0.9.0
 
 ## Table of Contents
 * FAQ
