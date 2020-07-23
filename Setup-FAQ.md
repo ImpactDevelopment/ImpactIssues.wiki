@@ -44,7 +44,7 @@ Make sure you're running Java 8. (this isn't an issue on Mac or Windows since Mi
 
 ### I have downloaded your installer. What do I do with it?
 
-Run it. Don't drag it into Minecraft, **don't open it with Winrar**, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
+Run it. Don't drag it into Minecraft, **don't open it with WinRAR**, don't add it as a Forge mod (Yes, people do all of these quite commonly.). If you got the `.exe`, **run** the `.exe`. If you got the `.jar`, **run** the `.jar`.
 
 ### I have downloaded a jar. I don't care that it's called `installer`. My instincts are telling me to put it in `.minecraft/mods` and I can't control myself!!
 
@@ -64,24 +64,24 @@ Minecraft 1.12.2 only, w/ Impact 4.6 or newer. Use the installer.
 
 ### MultiMC?
 
-[Here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Installing-with-MultiMC).
+[[Installing with MultiMC]]
 
 ### Liteloader?
 
-[Here](https://github.com/ImpactDevelopment/ImpactClient/wiki/Adding-LiteLoader).
+[[Adding LiteLoader]]
 
 ### How do I donate?
 
-[Here](https://impactclient.net/#donate).
+[Donate Here](https://impactclient.net/#donate)
 
-### Where is changelog? How do I know what is new?
+### Where is the changelog? How do I know what is new?
 
-[Here](https://impactclient.net/changelog).
+[Changelog](https://impactclient.net/changelog)
 
-### 👶😭 I don't want to run your installer can I just have the json/jar?
+### 👶😭 I don't want to run your installer can I just have the `json`/`jar`?
 
 For licensing reasons the jar must be built at install time, the combined binary can't be up for download.
 
 ### None of that helped me =(
 
-Ask in `#help` on the [discord](https://impactclient.net/discord.html).
+Ask in `#help` on the [Discord](https://impactclient.net/discord.html).
