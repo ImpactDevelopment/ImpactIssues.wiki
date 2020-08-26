@@ -32,7 +32,7 @@ No.
 
 [Here](https://www.virustotal.com/gui/file/46980156022b3143a4e1a5b54804f3b7057c7ec7eb5a305908df1e6abf276521/detection) is the clean VirusTotal scan for the installer `.jar`.
 
-[Here](https://www.virustotal.com/gui/file/ebbdf9c3808378f4e3b2adecdda60c6fe326f8c9b9abd6a662b3f80e51c4f271/detection) is the scan for the `.exe`. <s>It triggers McAfee only, since it is a jar that downloads and installs files (which is the entire point)</s> Not anymore :D.
+[Here](https://www.virustotal.com/gui/file/ebbdf9c3808378f4e3b2adecdda60c6fe326f8c9b9abd6a662b3f80e51c4f271/detection) is the scan for the `.exe`. It previously triggered McAfee, but now the scan shows the `.exe` is completely clean.
 
 ### I'm on Mac and Finder won't let me open the installer
 
