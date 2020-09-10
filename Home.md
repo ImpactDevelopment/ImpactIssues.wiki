@@ -5,7 +5,7 @@ Welcome to the start of the community documentation process! Please add document
 Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` format. External links should use [normal markdown format][md-links].
 
 ### ⚠ Important notice for Installer 0.9.1 users
-To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  Or better yet use installer [0.9.2](https://github.com/ImpactDevelopment/Installer/releases/tag/0.9.2) which automatically selects a compatible Minecraft version.
+To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  Or better yet use installer [0.9.3](https://github.com/ImpactDevelopment/Installer/releases/tag/0.9.3) which automatically selects a compatible Minecraft version.
 
 ## Table of Contents
 * FAQ
