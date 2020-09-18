@@ -8,6 +8,19 @@
 - You can find the latest version of Impact Installer [here](https://github.com/ImpactDevelopment/Installer/releases). Note you'll need at least version 0.8.0 for this process.
 - You can download MultiMC from their [website](https://multimc.org/). See their instructions for [how to install MultiMC](https://multimc.org/#Download) on your Operating System.
 
+## Step 2: Just Install It™
+
+1. Open Impact Installer (see [[Setup FAQ]] if you have issues)
+2. Select `Install for: "MultiMC Instance"`
+3. Use `Browse` to select your MultiMC install directory
+4. Choose the Minecraft/Impact version combo you want (`latest` is recommended)
+5. Select if you would like to include OptiFine in your Impact instance
+6. Click "Install"
+
+---
+
+## ⚠️ **This section (and onwards) is for older (before 0.9.3) Impact Installer versions only.**
+
 ## Step 2: Generate a MultiMC JSON patch using Impact Installer
 
 1. Open Impact Installer (see [[Setup FAQ]] if you have issues)
@@ -60,4 +73,38 @@ NOTE: You can use `Ctrl+A` followed by `Ctrl+C` to copy the generated JSON code
 1. Edit it
 1. Paste the following into the file (if your optifine version isn't same change line 13, 15 and 27 )
 
-[**Click for Lines**](https://raw.githubusercontent.com/Cazcez/not-for-u/9f60b67132575d53770e02836afa3a47442af21a/optifine.Optifine.json)
+<details>
+  <summary><b>Click for lines</b></summary>
+
+```
+{
+    "+tweakers": [
+        "optifine.OptiFineTweaker"
+    ],
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "MMC-filename": "launchwrapper-of-2.1.jar",
+            "MMC-hint": "local",
+            "name": "optifine:launchwrapper-of:2.1"
+        },
+        {
+            "MMC-filename": "OptiFine_1.14.4_HD_U_F5.jar",
+            "MMC-hint": "local",
+            "name": "optifine:OptiFine:1.14.4_HD_U_F5"
+        }
+    ],
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "name": "OptiFine",
+    "requires": [
+        {
+            "equals": "1.14.4",
+            "uid": "net.minecraft"
+        }
+    ],
+    "uid": "optifine.Optifine",
+    "version": "1.14.4_HD_U_F5"
+}
+```
+
+</details>
