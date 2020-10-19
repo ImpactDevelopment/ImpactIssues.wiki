@@ -15,13 +15,27 @@ Set your language to English. A reported solution is adding `-Duser.language=en 
 ### My game crashes with exit code 0!
 Downgrade your Java OpenJDK Modules! Impact is buggy on OpenJDK 11 and 14. So it's necessary to downgrade to Java OpenJDK 8.
 
-Debian/Ubuntu:
+Ubuntu/Debian 9 and older:
 ```
 sudo apt remove openjdk-11
 ```
 ```
 sudo apt install openjdk-8
 ```
+[note]: <> (of course debian is different now, info from https://stackoverflow.com/questions/57031649/how-to-install-openjdk-8-jdk-on-debian-10-buster)
+Debian 10 and newer:
+
+```
+wget -qO - https://adoptopenjdk.jfrog.io/adoptopenjdk/api/gpg/key/public | sudo apt-key add -
+
+sudo add-apt-repository --yes https://adoptopenjdk.jfrog.io/adoptopenjdk/deb/
+
+sudo apt-get update && sudo apt-get install adoptopenjdk-8-hotspot
+```
+```
+sudo apt remove openjdk-11
+```
+
 Arch:
 ```
 sudo pacman -R jre11-openjdk
