@@ -8,10 +8,12 @@ Error getting Impact API token from minecraft login
 java.io.IOException: /login/minecraft is not ok, it's 401
 ```
 
+### My game freezes on a dirt screen when I join
+This is caused by ESP's shader mode not getting along with Optifine shaders. Either disable Optifine shaders, disable ESP, or change ESP's mode to something other than shader.
+
 ### My game crashes and my language is NOT English
 Set your language to English. A reported solution is adding `-Duser.language=en -Duser.country=US` to your JVM arguments. This is caused by [mixin](https://github.com/SpongePowered/Mixin/issues/315)
 
-### 
 ### My game crashes with exit code 0!
 Downgrade your Java OpenJDK Modules! Impact is buggy on OpenJDK 11 and 14. So it's necessary to downgrade to Java OpenJDK 8.
 
