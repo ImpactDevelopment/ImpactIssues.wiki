@@ -11,13 +11,13 @@ Instead of opening the .jar by double clicking, right click the file (ctrl+click
 The same window will come up, but now there is an Open option next to Cancel, like this:  
 <img width="500" src="https://imgur.com/UdOax6u.jpg">
 
-2. If that doesn't work, open Terminal.app and paste in `java -jar ~/Downloads/ImpactInstaller-0.9.0.jar` then hit enter.
+2. If that doesn't work, open Terminal.app and paste in `java -jar ~/Downloads/ImpactInstaller-0.9.3.jar` then hit enter.
 
-3. If that doesn't work, open Terminal.app and paste in `~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home/bin/java -jar ~/Downloads/ImpactInstaller-0.9.0.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
+3. If that doesn't work, open Terminal.app and paste in `~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home/bin/java -jar ~/Downloads/ImpactInstaller-0.9.3.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
 
-4. If that doesn't work, open Terminal.app and paste in `JAVA_HOME=~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home java -jar ~/Downloads/ImpactInstaller-0.9.0.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
+4. If that doesn't work, open Terminal.app and paste in `JAVA_HOME=~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home java -jar ~/Downloads/ImpactInstaller-0.9.3.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
 
-5. If that doesn't work, open Terminal.app and paste in `JAVA_HOME=~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home ~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home/bin/java -jar ~/Downloads/ImpactInstaller-0.9.0.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
+5. If that doesn't work, open Terminal.app and paste in `JAVA_HOME=~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home ~/Library/Application\ Support/minecraft/runtime/jre-x64/jre.bundle/Contents/Home/bin/java -jar ~/Downloads/ImpactInstaller-0.9.3.jar` then hit enter. This only works if you already have Minecraft installed and have run it at least once.
 
 # Install a JDK
 <img width="500" alt="To use the java -jar ImpactInstaller.jar command line tool you need to install a JDK." src="https://imgur.com/a5sLoOj.png">
