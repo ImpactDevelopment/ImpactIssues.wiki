@@ -1,1 +1,0 @@
-Join the [official Impact discord](https://impactclient.net/discord) today!
