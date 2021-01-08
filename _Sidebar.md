@@ -1,1 +1,1 @@
-Chat with us or get support on [our discord](https://impactclient.net/discord) 😃
+If you're still having trouble using Impact, feel free to join [our discord](https://impactclient.net/discord) 😃
