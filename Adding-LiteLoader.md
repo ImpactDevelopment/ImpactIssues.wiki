@@ -1,23 +1,23 @@
 # Instructions for adding LiteLoader to Impact
+LiteLoader is a free mod loading system for Minecraft versions 1.5 to 1.12. As Impact currently only has support for 1.12 and above, this guide will teach you how to install Minecraft 1.12.2 on LiteLoader.
 
+## 1) First, install Impact
 
-## First, install Impact
+Install Impact normally (without Forge) with the instructions in at [[Installation]].
 
-See [[Installation]]
+## 2) Download the LiteLoader installer
 
-## Download the LiteLoader installer
+You can find the downloads for LiteLoader [here](https://www.liteloader.com/download). The version we'll be using is 1.12.2, from [LiteLoader's website](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-installer-1.12.2-00-SNAPSHOT.exe).
 
-You can find the downloads for LiteLoader [here](https://www.liteloader.com/download)
+## 3) Run the LiteLoader installer
 
-## Run the LiteLoader installer
-
-Run the LiteLoader installer and create a new profile, extending Impact's
+Run the LiteLoader installer and create a new profile, choosing Impact under "Extend  from".
 
 ![Installer](https://i.imgur.com/8NnyH1a.png)
 
-## Modify the JSON (for Impact versions before 4.4)
+## 4.1) Modify the JSON (for Impact versions before 4.4)
 
-<details><summary><strong>Do this if using 4.3 or older</strong></summary>
+<details><summary><strong>If using Impact 4.3 or older, follow these instructions</strong></summary>
 
 Find the new Impact+LiteLoader combo JSON that the installer created, and modify the last argument to read as follows:
 
@@ -25,7 +25,7 @@ Find the new Impact+LiteLoader combo JSON that the installer created, and modify
 
 </details>
 
-## Modify the JSON (Applies to all versions)
+## 4.2) Modify the JSON (Applies to all versions)
 
 You will need to modify the LiteLoader jar and the JSON itself to remove the outdated Mixin dependency from LiteLoader.
 
@@ -46,7 +46,7 @@ This will prevent the LiteLoader jar from being "fixed" and having the Mixin ver
 
 </details>
 
-## Run the new Profile
+## 5) Run the new Profile
 
 Now you can open the Minecraft launcher and run the combo profile as normal.
 
