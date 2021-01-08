@@ -1,3 +1,6 @@
+# Attention!
+## This page is outdated and has been depreceated in favour of [[Installing with MultiMC]]
+
 MultiMC is an open-source Minecraft launcher designed for hosting multiple mod profiles. Due to the nature of MultiMC, extra steps are required to install Impact on a profile. Those steps are below.
 
 1. Open MultiMC (if you don't have it yet install from https://multimc.org/)
