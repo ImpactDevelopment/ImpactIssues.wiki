@@ -16,7 +16,8 @@ To install Impact as a Forge mod, select the Minecraft version 1.12.2 before swi
   - [[Using Impact with MultiMC | Installing-with-MultiMC]]
   - [[Adding LiteLoader]]
   - [[Adding OptiFine]]
-  - [[Opening the installer on Mac]]
+  - [[Opening the Installer on Windows]]
+  - [[Opening the Installer on Mac]]
 * Mods
   - [[Combat]]
     + [[Aimbot|Combat#aimbot]]
