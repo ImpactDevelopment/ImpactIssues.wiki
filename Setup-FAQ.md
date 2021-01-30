@@ -35,9 +35,13 @@ No.
 
 [Here](https://www.virustotal.com/gui/file/ebbdf9c3808378f4e3b2adecdda60c6fe326f8c9b9abd6a662b3f80e51c4f271/detection) is the scan for the `.exe`. It previously triggered McAfee, but now the scan shows the `.exe` is completely clean.
 
+### I'm on Windows and it says it “protected my PC”
+
+[[Opening the Installer on Windows]]
+
 ### I'm on Mac and Finder won't let me open the installer
 
-[[Opening the installer on Mac]]
+[[Opening the Installer on Mac]]
 
 ### I'm on Linux and I can't run the installer / the client crashes immediately
 
