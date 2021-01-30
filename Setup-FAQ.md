@@ -10,7 +10,7 @@ If you are on Windows, **please** use the Windows only version of the installer 
 
 [Windows Tutorial](https://youtu.be/QP6CN-1JYYE)
 
-[Mac OSX Tutorial](https://www.youtube.com/watch?v=BBO0v4eq95k)
+[Mac OSX Tutorial](https://youtu.be/BBO0v4eq95k)
 
 [Linux Tutorial](https://youtu.be/XPLvooJeQEI)
 
