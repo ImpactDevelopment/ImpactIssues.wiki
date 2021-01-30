@@ -81,7 +81,10 @@ Minecraft 1.12.2 only, w/ Impact 4.6 or newer. Use the installer.
 
 ### 👶😭 I don't want to run your installer can I just have the `json`/`jar`?
 
-For licensing reasons the jar must be built at install time, the combined binary can't be up for download.
+The json (or jar for Forge installs) is built by the Installer during installation. It is subtly different depending on which options you choose. <br>
+For these reasons, we don't provide pre-built versions of the jar or json and instead provide a single universal installer.
+
+The forge jar built by the installer also contains 3rd party libraries, for legal reasons these should be sourced during installation and we will not distribute these as a single download.
 
 ### None of that helped me =(
 
