@@ -1,1 +1,0 @@
-I support the impact dev team existing, but as long as they're routing me through literal viruses, I will fight it.
