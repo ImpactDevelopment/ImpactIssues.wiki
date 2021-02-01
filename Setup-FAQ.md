@@ -16,7 +16,7 @@ If you are on Windows, **please** use the Windows only version of the installer 
 
 ### I don't want to do your Adfly.
 
-Good news, we no longer use Adfly! <br>
+Good news, we no longer use Adfly!  
 If you are still being redirected to adfly, you probably have an old version of our website cached. Please clear your cache or hard-reload our site (usually `Ctrl`+`Shift`+`R`).
 
 ### The download is stuck at 100%
