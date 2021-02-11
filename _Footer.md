@@ -8,3 +8,5 @@ The Impact Wiki does not condone copyright infringement. When a copyrighted or t
 on the Impact Wiki, hosted on servers in the United States by the GitHub on behalf of the Impact Wiki, a non-profit organisation, constitutes fair use under United States copyright law. Other uses of this image may be copyright infringement. 
 
 In the case you believe your copyright is being infringed, please contact Impact Client and the infringing content will be removed.
+
+bye and please die
