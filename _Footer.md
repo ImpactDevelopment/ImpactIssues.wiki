@@ -9,4 +9,6 @@ on the Impact Wiki, hosted on servers in the United States by the GitHub on beha
 
 In the case you believe your copyright is being infringed, please contact Impact Client and the infringing content will be removed.
 
-bye and please die
+Also I found this weird Glitch that allows me to do this,
+
+also subscribe to ismail studios on YT :)
