@@ -1,1 +1,1 @@
-join the fucking [discord](https://impactclient.net/discord)
+join the fucking [discord](https://impactclient.net/discord) now
