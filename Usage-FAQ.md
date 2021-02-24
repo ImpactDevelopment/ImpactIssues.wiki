@@ -82,4 +82,4 @@ Depends on the dupe
 
 It does exactly what you think it does
 
-### My game Minecraft launcher crashes every time I try to run the game with Impact.
+### My Minecraft launcher crashes every time I try to run the game with Impact.
