@@ -48,6 +48,6 @@ Changes visible weather to the selected weather or don't choose to remove weathe
 Option       | default   | type     | description
  :---        | :---      | :---     | :---
 Rain         | `off`     | toggle   | Starts raining
-Thunder      | 'off'     | toggle   | Starts thunder storming. Note that this will also cause rain
+Thunder      | `off`     | toggle   | Starts thunder storming. Note that this will also cause rain
 Visible      | `on`      | toggle   | Show in the HUD array list when enabled
 Keybind      | `NONE`    | key      | The key to open the ClickGUI
