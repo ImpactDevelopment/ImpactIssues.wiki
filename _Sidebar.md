@@ -1,1 +1,3 @@
-If you're still having trouble using Impact, feel free to join [our discord](https://impactclient.net/discord) 😃
+If you're still having trouble using Impact, feel free to join ~~our Discord~~ 😃
+
+Never mind, our Discord server has been terminated.
