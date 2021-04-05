@@ -7,6 +7,9 @@ Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` fo
 ### ⚠ Important notice for Installer 0.9.1 users
 To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  Or better yet use installer [0.9.4](https://github.com/ImpactDevelopment/Installer/releases/tag/0.9.4) which automatically selects a compatible Minecraft version.
 
+### ⚠ Important notice for Installer 0.9.4 users  
+Yes, OptiFine is broken lol - The installer currently does not support installing OptiFine 1.16.x into Impact.
+
 ## Table of Contents
 * FAQ
   - [[Setup FAQ]]
