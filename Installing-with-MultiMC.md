@@ -58,7 +58,7 @@ NOTE: You can use `Ctrl+A` followed by `Ctrl+C` to copy the generated JSON code
 10. Save the file
 11. Click Run and you should see Impact launch :smiley:
  
-## Adding OptiFine for 1.14.4
+## Adding OptiFine for 1.14+
 
 **Impact Installer's optifine json not working so set optifine version to none**
 
