@@ -1,4 +1,4 @@
-# Impact Wiki homepage
+# Coping Wiki homepage
 
 Welcome to the start of the community documentation process for Impact Client, a free utility mod. Please add documentation where needed, avoid duplicating pages and try and keep to a consistent format.
 
