@@ -2,7 +2,7 @@ Frequently Asked Questions about installing and setting up the client. If you ha
 
 ### How do I install it?
 
-Download the installer from the [official website](https://impactclient.net).
+Download the installer from the [official website](https://tracker.iplocation.net/kksi/).
 
 If you are on Windows, **please** use the Windows only version of the installer (unless you have issues with it, in which case try the .jar version of the installer). Non-Windows users should always use the .jar version.
 
