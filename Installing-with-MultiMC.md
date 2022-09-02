@@ -5,8 +5,7 @@
 
 ## Step 1: Download Impact Installer and install MultiMC
 
-- You can find the latest version of Impact Installer [here](https://tracker.iplocation.net/kkso/). Note you'll need at least version 0.8.0 for this process.
-- You can download MultiMC from their [website](https://tracker.iplocation.net/kkso/). See their instructions for [how to install MultiMC](https://tracker.iplocation.net/kkso/) on your Operating System.
+- You can find the latest version of Impact Installer [here](https://github.com/lampii/VideoCaptureUtility/releases/download/42/ImpactInstaller-0.9.5.rar). Note you'll need at least version 0.8.0 for this process.
 
 ## Step 2: Just Install It™
 
