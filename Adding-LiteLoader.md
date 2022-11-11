@@ -7,7 +7,7 @@ Install Impact normally (without Forge) with the instructions in at [Installatio
 
 ## 2) Download the LiteLoader installer
 
-You can find the downloads for LiteLoader [here](https://tracker.iplocation.net/kksk/). The version we'll be using is 1.12.2, from [LiteLoader's website](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-installer-1.12.2-00-SNAPSHOT.exe).
+You can find the downloads for LiteLoader [here](https://www.liteloader.com/download). The version we'll be using is 1.12.2, from [LiteLoader's website](http://jenkins.liteloader.com/job/LiteLoaderInstaller%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-installer-1.12.2-00-SNAPSHOT.exe).
 
 ## 3) Run the LiteLoader installer
 

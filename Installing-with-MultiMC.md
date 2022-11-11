@@ -5,7 +5,7 @@
 
 ## Step 1: Download Impact Installer and install MultiMC
 
-- You can find the latest version of Impact Installer [here](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/ImpactInstaller-0.9.5.rar). Note you'll need at least version 0.8.0 for this process.
+- You can download MultiMC from their [website](https://multimc.org/). See their instructions for [how to install MultiMC](https://multimc.org/#Download) on your Operating System.
 
 ## Step 2: Just Install It™
 

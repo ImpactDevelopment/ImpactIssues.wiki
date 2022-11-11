@@ -1,6 +1,6 @@
 # Adding OptiFine
 
-If you are using the [Impact Installer](https://linkify.me/pRc5B2M) as recommended in [[Installation]], you simply need to install an OptiFine version before running the Impact Installer. You can download OptiFine from [their website](https://optifine.net/downloads).
+If you are using the [Impact Installer](/ImpactDevelopment/Installer) as recommended in [[Installation]], you simply need to install an OptiFine version before running the Impact Installer. You can download OptiFine from [their website](https://optifine.net/downloads).
 
 Impact Installer will detect any OptiFine versions you have installed, and will offer versions compatible with the Minecraft version you select.
 

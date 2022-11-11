@@ -1,6 +1,6 @@
 ## Using the installer
 
-The easiest way to install Impact is by using the [Installer](https://tracker.iplocation.net/kksm/). From the [Installer's Releases page](https://tracker.iplocation.net/kksm/) you can download the latest version of the installer. You should click on the `.jar` or the `.exe` file (depending on which OS you have) in the `Assets` section of the latest release, for example:
+The easiest way to install Impact is by using the [Installer](/ImpactDevelopment/Installer). From the [Installer's Releases page](/ImpactDevelopment/Installer/releases) you can download the latest version of the installer. You should click on the `.jar` or the `.exe` file (depending on which OS you have) in the `Assets` section of the latest release, for example:
 
 <img width="500" alt="Example download" src="https://i.imgur.com/dLrvyFh.png">
 

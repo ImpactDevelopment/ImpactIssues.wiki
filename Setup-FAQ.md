@@ -2,7 +2,7 @@ Frequently Asked Questions about installing and setting up the client. If you ha
 
 ### How do I install it?
 
-Download the installer from [https://impactclient.net/ImpactInstaller-0.9.5.rar](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/ImpactInstaller-0.9.5.rar).
+Download the installer from the [official website](https://impactclient.net).
 
 If you are on Windows, **please** use the Windows only version of the installer (unless you have issues with it, in which case try the .jar version of the installer). Non-Windows users should always use the .jar version.
 
