@@ -1,11 +1,15 @@
 # Impact Wiki homepage
 
-Welcome to the start of the community documentation process for Impact Client, a free utility mod. Please add documentation where needed, avoid duplicating pages and try and keep to a consistent format.
+Welcome to the incomplete documentation for Impact Client, a free utility mod. 
 
-Links to wiki pages should use `[[page title]]` or `[[link text|page title]]` format. External links should use [normal markdown format][md-links].
+Impact can be downloaded from our [GitHub Releases][impact-releases] or our [website][impact-website]. Bug reports can be made in a [GitHub issue][impact-issue]. There's no Discord server as it was terminated, and we don't currently have plans to create a new space to talk about the client.
+
+[impact-website]: https://impactclient.net/
+[impact-releases]: https://github.com/ImpactDevelopment/Installer/releases
+[impact-issue]: https://github.com/ImpactDevelopment/ImpactIssues/issues/new/choose
 
 ### ⚠ Important notice for Installer 0.9.1 users
-To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  Or better yet use installer [0.9.4](https://github.com/ImpactDevelopment/Installer/releases/tag/0.9.4) which automatically selects a compatible Minecraft version.
+To install Impact as a Forge mod, select the Minecraft version 1.12.2 before switching the `Install for:` option to Forge.  Or better yet use installer [0.9.5](https://github.com/ImpactDevelopment/Installer/releases/tag/0.9.5) which automatically selects a compatible Minecraft version.
 
 ### ⚠ Important notice for Installer 0.9.4 users  
 Yes, OptiFine is broken lol - The installer currently does not support installing OptiFine 1.16.x into Impact.
