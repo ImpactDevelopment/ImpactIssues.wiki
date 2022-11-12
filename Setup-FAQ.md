@@ -92,4 +92,4 @@ The forge jar built by the installer also contains 3rd party libraries, for lega
 
 ### None of that helped me =(
 
-Ask in `#help` on the [Discord](https://impactclient.net/discord.html).
+~~Ask in `#help` on the [Discord](https://impactclient.net/discord.html).~~ The Discord server has unfortunately been terminated.
