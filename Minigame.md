@@ -1,5 +1,8 @@
 **Cops and Crims**
 ----------
+
+The minigame modules are severely outdated and unsupported.
+
 Pwn NOOBS in a BTEC Counter-Strike: Global Offensive
 
 | Option            | default | type   | description                                         |
