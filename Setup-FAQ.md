@@ -31,9 +31,9 @@ No.
 
 [Here](https://github.com/ImpactDevelopment/Installer) is the source code which you can build for yourself.
 
-[Here](https://www.virustotal.com/gui/file/46980156022b3143a4e1a5b54804f3b7057c7ec7eb5a305908df1e6abf276521/detection) is the clean VirusTotal scan for the installer `.jar`.
+[Here](https://www.virustotal.com/gui/url/7c053f737fac3b2d3bc2a3678c470f2b71abedeeba853a208c1147b1af086648/detection) is the clean VirusTotal scan for the installer `.jar`.
 
-[Here](https://www.virustotal.com/gui/file/ebbdf9c3808378f4e3b2adecdda60c6fe326f8c9b9abd6a662b3f80e51c4f271/detection) is the scan for the `.exe`. It previously triggered McAfee, but now the scan shows the `.exe` is completely clean.
+[Here](https://www.virustotal.com/gui/url/5089e08baf61d925be6b0fcab6e931ec0dbfbe167e716137f0afcd030ed1a591/detection) is the scan for the `.exe`. It previously triggered McAfee, but now the scan shows the `.exe` is completely clean.
 
 ### I'm on Windows and it says it “protected my PC”
 
